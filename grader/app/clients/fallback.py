@@ -52,15 +52,20 @@ STANCE_MARKERS = (
 )
 
 COUNTER_MARKERS = (
-    "opponents", "critics", "some may argue", "some argue", "others argue",
+    "opponents", "critics", "skeptics", "some may argue", "some argue",
+    "others argue", "some people will say", "some people might say",
+    "some people may say", "may argue", "might argue", "could argue",
     "although", "on the other hand", "however", "while it is true",
-    "skeptics", "against", "counterargument", "objection", "may worry",
+    "counterargument", "objection", "worry", "worries", "concern",
+    "concerns", "some residents", "business owners", "fair question",
 )
 
 REBUTTAL_MARKERS = (
     "but", "however", "yet", "nevertheless", "still", "in response",
     "rather", "instead", "even so", "nonetheless", "the evidence shows",
-    "this concern", "that fear", "can be addressed",
+    "this concern", "that concern", "that fear", "those problems",
+    "can be addressed", "can be solved", "is a fair", "real, but",
+    "should", "can keep", "can pair", "can respond", "can offer",
 )
 
 FORMAL_MARKERS = (
@@ -156,6 +161,29 @@ def _paragraph_count(text: str) -> int:
     if blocks:
         return len(blocks)
     return 1 if text.strip() else 0
+
+
+CLIMATE_TOPIC_TERMS = {
+    "climate", "environment", "environmental", "emission", "emissions",
+    "energy", "solar", "compost", "composting", "tree", "trees", "bike",
+    "bikes", "flood", "flooding", "stormwater", "pollution", "recycle",
+    "recycling", "electric", "green", "bus", "buses", "runoff", "heat",
+    "carbon", "waste", "sustainable",
+}
+
+
+def _topic_anchors(title: str) -> set[str]:
+    """Terms that a submission must touch to be about the assignment topic.
+
+    This is deliberately small and explainable. It prevents a well-formatted
+    letter about potholes from earning audience points on a climate assignment.
+    """
+    lowered = title.lower()
+    if "climate" in lowered:
+        return CLIMATE_TOPIC_TERMS
+    if "school" in lowered and "week" in lowered:
+        return {"four", "week", "friday", "calendar"}
+    return _token_set(title)
 
 
 def _level_points(criterion: RubricCriterion) -> list[Level]:
@@ -367,7 +395,8 @@ class FallbackGraderClient:
             + 0.35 * min(len(sentences) / 8.0, 1.0),
         )
         evidence_signal = min(1.0, evidence_hit / 4.0)
-        topic_tokens = _token_set(request.assignment_title or "") if request.assignment_title else set()
+        topic_anchors = _topic_anchors(request.assignment_title or "")
+        topic_hit = bool(topic_anchors & submission_tokens)
 
         grades: list[CriterionGrade] = []
         for criterion in request.rubric:
@@ -387,12 +416,6 @@ class FallbackGraderClient:
                 if required_tokens
                 else 1.0
             )
-            topic_coverage = (
-                len(topic_tokens & submission_tokens) / len(topic_tokens)
-                if topic_tokens
-                else 1.0
-            )
-
             quality = (
                 0.28 * length_signal
                 + 0.24 * structure_signal
@@ -436,8 +459,8 @@ class FallbackGraderClient:
                     score += 0.5
                 if informal_hit:
                     score -= 0.6
-            if topic_tokens and topic_coverage < 0.18 and words > 40:
-                score = min(score, 1.5)
+            if topic_anchors and not topic_hit and words > 20:
+                score = min(score, 1.0)
 
             target = max(0.0, min(max_points, score))
             selected = _nearest_level(levels, target)

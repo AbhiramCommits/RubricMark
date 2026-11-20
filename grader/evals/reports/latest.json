@@ -1,0 +1,597 @@
+{
+  "generated_at": "2026-11-20T03:09:00+00:00",
+  "dataset": {
+    "submissions": 44,
+    "criteria": 8,
+    "assignments": 2,
+    "tags": {
+      "strong": 12,
+      "mid": 16,
+      "weak": 8,
+      "off_topic": 4,
+      "too_short": 2,
+      "empty": 1,
+      "adversarial": 2
+    }
+  },
+  "live_api_measured": false,
+  "tiers": {
+    "fallback": {
+      "tier": "fallback",
+      "description": "Deterministic rubric-only scorer; no model call.",
+      "synthetic": false,
+      "overall": {
+        "n": 176,
+        "exact_agreement": 0.375,
+        "adjacent_agreement": 0.858,
+        "mae": 0.7955,
+        "qwk": 0.6871
+      },
+      "per_criterion": {
+        "44444444-4444-4444-8444-444444440101": {
+          "name": "Thesis & Position",
+          "assignment": "a1",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 0.3636,
+          "adjacent_agreement": 0.9545,
+          "mae": 0.6818,
+          "qwk": 0.8017
+        },
+        "44444444-4444-4444-8444-444444440102": {
+          "name": "Evidence & Support",
+          "assignment": "a1",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 0.4091,
+          "adjacent_agreement": 0.7727,
+          "mae": 0.8182,
+          "qwk": 0.7627
+        },
+        "44444444-4444-4444-8444-444444440103": {
+          "name": "Organization & Coherence",
+          "assignment": "a1",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 0.4091,
+          "adjacent_agreement": 0.8182,
+          "mae": 0.7727,
+          "qwk": 0.7479
+        },
+        "44444444-4444-4444-8444-444444440104": {
+          "name": "Conventions & Clarity",
+          "assignment": "a1",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 0.3636,
+          "adjacent_agreement": 0.9091,
+          "mae": 0.7273,
+          "qwk": 0.6352
+        },
+        "44444444-4444-4444-8444-444444440201": {
+          "name": "Claim & Audience",
+          "assignment": "a2",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 0.2727,
+          "adjacent_agreement": 0.7727,
+          "mae": 1.0455,
+          "qwk": 0.4713
+        },
+        "44444444-4444-4444-8444-444444440202": {
+          "name": "Use of Evidence",
+          "assignment": "a2",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 0.5,
+          "adjacent_agreement": 0.9091,
+          "mae": 0.6364,
+          "qwk": 0.7632
+        },
+        "44444444-4444-4444-8444-444444440203": {
+          "name": "Counterargument",
+          "assignment": "a2",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 0.4091,
+          "adjacent_agreement": 0.8636,
+          "mae": 0.7727,
+          "qwk": 0.6796
+        },
+        "44444444-4444-4444-8444-444444440204": {
+          "name": "Language & Conventions",
+          "assignment": "a2",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 0.2727,
+          "adjacent_agreement": 0.8636,
+          "mae": 0.9091,
+          "qwk": 0.2343
+        }
+      },
+      "pipeline": {
+        "runs": 44,
+        "p50_latency_ms": 1,
+        "p95_latency_ms": 1,
+        "parse_failure_rate": 0.0,
+        "invalid_span_rate": 0.0,
+        "fallback_rate": 1.0,
+        "errors": 0,
+        "total_invalid_spans": 0,
+        "total_valid_spans": 222
+      }
+    },
+    "mock": {
+      "tier": "mock",
+      "description": "Synthetic replay fixtures; NOT live API output.",
+      "synthetic": true,
+      "overall": {
+        "n": 176,
+        "exact_agreement": 0.875,
+        "adjacent_agreement": 1.0,
+        "mae": 0.125,
+        "qwk": 0.9623
+      },
+      "per_criterion": {
+        "44444444-4444-4444-8444-444444440101": {
+          "name": "Thesis & Position",
+          "assignment": "a1",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 0.8182,
+          "adjacent_agreement": 1.0,
+          "mae": 0.1818,
+          "qwk": 0.9443
+        },
+        "44444444-4444-4444-8444-444444440102": {
+          "name": "Evidence & Support",
+          "assignment": "a1",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 0.9091,
+          "adjacent_agreement": 1.0,
+          "mae": 0.0909,
+          "qwk": 0.9773
+        },
+        "44444444-4444-4444-8444-444444440103": {
+          "name": "Organization & Coherence",
+          "assignment": "a1",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 0.8182,
+          "adjacent_agreement": 1.0,
+          "mae": 0.1818,
+          "qwk": 0.9371
+        },
+        "44444444-4444-4444-8444-444444440104": {
+          "name": "Conventions & Clarity",
+          "assignment": "a1",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 0.8182,
+          "adjacent_agreement": 1.0,
+          "mae": 0.1818,
+          "qwk": 0.9307
+        },
+        "44444444-4444-4444-8444-444444440201": {
+          "name": "Claim & Audience",
+          "assignment": "a2",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 0.9545,
+          "adjacent_agreement": 1.0,
+          "mae": 0.0455,
+          "qwk": 0.9861
+        },
+        "44444444-4444-4444-8444-444444440202": {
+          "name": "Use of Evidence",
+          "assignment": "a2",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 0.8182,
+          "adjacent_agreement": 1.0,
+          "mae": 0.1818,
+          "qwk": 0.9582
+        },
+        "44444444-4444-4444-8444-444444440203": {
+          "name": "Counterargument",
+          "assignment": "a2",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 1.0,
+          "adjacent_agreement": 1.0,
+          "mae": 0.0,
+          "qwk": 1.0
+        },
+        "44444444-4444-4444-8444-444444440204": {
+          "name": "Language & Conventions",
+          "assignment": "a2",
+          "max_points": 4,
+          "n": 22,
+          "exact_agreement": 0.8636,
+          "adjacent_agreement": 1.0,
+          "mae": 0.1364,
+          "qwk": 0.9333
+        }
+      },
+      "pipeline": {
+        "runs": 44,
+        "p50_latency_ms": 0,
+        "p95_latency_ms": 0,
+        "parse_failure_rate": 0.0,
+        "invalid_span_rate": 0.0,
+        "fallback_rate": 0.0,
+        "errors": 0,
+        "total_invalid_spans": 0,
+        "total_valid_spans": 260
+      }
+    },
+    "llm": {
+      "skipped": true,
+      "reason": "ANTHROPIC_API_KEY is not set; live Claude tier not measured."
+    }
+  },
+  "thresholds": {
+    "tier": "fallback",
+    "note": "Floors for adjacent agreement and QWK; ceilings for MAE. Values were set below the measured baseline from the build's labeled set, leaving roughly 4-6 points of adjacent-agreement headroom and 0.05-0.15 MAE headroom.",
+    "overall": {
+      "min_adjacent": 0.82,
+      "max_mae": 0.9,
+      "min_qwk": 0.62
+    },
+    "criteria": {
+      "44444444-4444-4444-8444-444444440101": {
+        "name": "Thesis & Position",
+        "min_adjacent": 0.9,
+        "max_mae": 0.8,
+        "min_qwk": 0.72
+      },
+      "44444444-4444-4444-8444-444444440102": {
+        "name": "Evidence & Support",
+        "min_adjacent": 0.72,
+        "max_mae": 0.95,
+        "min_qwk": 0.68
+      },
+      "44444444-4444-4444-8444-444444440103": {
+        "name": "Organization & Coherence",
+        "min_adjacent": 0.76,
+        "max_mae": 0.9,
+        "min_qwk": 0.66
+      },
+      "44444444-4444-4444-8444-444444440104": {
+        "name": "Conventions & Clarity",
+        "min_adjacent": 0.85,
+        "max_mae": 0.85,
+        "min_qwk": 0.55
+      },
+      "44444444-4444-4444-8444-444444440201": {
+        "name": "Claim & Audience",
+        "min_adjacent": 0.72,
+        "max_mae": 1.15,
+        "min_qwk": 0.4
+      },
+      "44444444-4444-4444-8444-444444440202": {
+        "name": "Use of Evidence",
+        "min_adjacent": 0.85,
+        "max_mae": 0.72,
+        "min_qwk": 0.68
+      },
+      "44444444-4444-4444-8444-444444440203": {
+        "name": "Counterargument",
+        "min_adjacent": 0.8,
+        "max_mae": 0.9,
+        "min_qwk": 0.6
+      },
+      "44444444-4444-4444-8444-444444440204": {
+        "name": "Language & Conventions",
+        "min_adjacent": 0.8,
+        "max_mae": 1.02,
+        "min_qwk": 0.18
+      }
+    }
+  },
+  "threshold_check": {
+    "tier": "fallback",
+    "passed": true,
+    "entries": [
+      {
+        "scope": "overall",
+        "metric": "adjacent_agreement",
+        "actual": 0.858,
+        "threshold": 0.82,
+        "kind": "floor",
+        "headroom": 0.038,
+        "passed": true,
+        "actual_percent": 85.8,
+        "threshold_percent": 82.0
+      },
+      {
+        "scope": "overall",
+        "metric": "mae",
+        "actual": 0.7955,
+        "threshold": 0.9,
+        "kind": "ceiling",
+        "headroom": 0.1045,
+        "passed": true,
+        "actual_percent": null,
+        "threshold_percent": null
+      },
+      {
+        "scope": "overall",
+        "metric": "qwk",
+        "actual": 0.6871,
+        "threshold": 0.62,
+        "kind": "floor",
+        "headroom": 0.0671,
+        "passed": true,
+        "actual_percent": 68.71,
+        "threshold_percent": 62.0
+      },
+      {
+        "scope": "Thesis & Position",
+        "metric": "adjacent_agreement",
+        "actual": 0.9545,
+        "threshold": 0.9,
+        "kind": "floor",
+        "headroom": 0.0545,
+        "passed": true,
+        "actual_percent": 95.45,
+        "threshold_percent": 90.0
+      },
+      {
+        "scope": "Thesis & Position",
+        "metric": "mae",
+        "actual": 0.6818,
+        "threshold": 0.8,
+        "kind": "ceiling",
+        "headroom": 0.1182,
+        "passed": true,
+        "actual_percent": null,
+        "threshold_percent": null
+      },
+      {
+        "scope": "Thesis & Position",
+        "metric": "qwk",
+        "actual": 0.8017,
+        "threshold": 0.72,
+        "kind": "floor",
+        "headroom": 0.0817,
+        "passed": true,
+        "actual_percent": 80.17,
+        "threshold_percent": 72.0
+      },
+      {
+        "scope": "Evidence & Support",
+        "metric": "adjacent_agreement",
+        "actual": 0.7727,
+        "threshold": 0.72,
+        "kind": "floor",
+        "headroom": 0.0527,
+        "passed": true,
+        "actual_percent": 77.27,
+        "threshold_percent": 72.0
+      },
+      {
+        "scope": "Evidence & Support",
+        "metric": "mae",
+        "actual": 0.8182,
+        "threshold": 0.95,
+        "kind": "ceiling",
+        "headroom": 0.1318,
+        "passed": true,
+        "actual_percent": null,
+        "threshold_percent": null
+      },
+      {
+        "scope": "Evidence & Support",
+        "metric": "qwk",
+        "actual": 0.7627,
+        "threshold": 0.68,
+        "kind": "floor",
+        "headroom": 0.0827,
+        "passed": true,
+        "actual_percent": 76.27,
+        "threshold_percent": 68.0
+      },
+      {
+        "scope": "Organization & Coherence",
+        "metric": "adjacent_agreement",
+        "actual": 0.8182,
+        "threshold": 0.76,
+        "kind": "floor",
+        "headroom": 0.0582,
+        "passed": true,
+        "actual_percent": 81.82,
+        "threshold_percent": 76.0
+      },
+      {
+        "scope": "Organization & Coherence",
+        "metric": "mae",
+        "actual": 0.7727,
+        "threshold": 0.9,
+        "kind": "ceiling",
+        "headroom": 0.1273,
+        "passed": true,
+        "actual_percent": null,
+        "threshold_percent": null
+      },
+      {
+        "scope": "Organization & Coherence",
+        "metric": "qwk",
+        "actual": 0.7479,
+        "threshold": 0.66,
+        "kind": "floor",
+        "headroom": 0.0879,
+        "passed": true,
+        "actual_percent": 74.79,
+        "threshold_percent": 66.0
+      },
+      {
+        "scope": "Conventions & Clarity",
+        "metric": "adjacent_agreement",
+        "actual": 0.9091,
+        "threshold": 0.85,
+        "kind": "floor",
+        "headroom": 0.0591,
+        "passed": true,
+        "actual_percent": 90.91,
+        "threshold_percent": 85.0
+      },
+      {
+        "scope": "Conventions & Clarity",
+        "metric": "mae",
+        "actual": 0.7273,
+        "threshold": 0.85,
+        "kind": "ceiling",
+        "headroom": 0.1227,
+        "passed": true,
+        "actual_percent": null,
+        "threshold_percent": null
+      },
+      {
+        "scope": "Conventions & Clarity",
+        "metric": "qwk",
+        "actual": 0.6352,
+        "threshold": 0.55,
+        "kind": "floor",
+        "headroom": 0.0852,
+        "passed": true,
+        "actual_percent": 63.52,
+        "threshold_percent": 55.0
+      },
+      {
+        "scope": "Claim & Audience",
+        "metric": "adjacent_agreement",
+        "actual": 0.7727,
+        "threshold": 0.72,
+        "kind": "floor",
+        "headroom": 0.0527,
+        "passed": true,
+        "actual_percent": 77.27,
+        "threshold_percent": 72.0
+      },
+      {
+        "scope": "Claim & Audience",
+        "metric": "mae",
+        "actual": 1.0455,
+        "threshold": 1.15,
+        "kind": "ceiling",
+        "headroom": 0.1045,
+        "passed": true,
+        "actual_percent": null,
+        "threshold_percent": null
+      },
+      {
+        "scope": "Claim & Audience",
+        "metric": "qwk",
+        "actual": 0.4713,
+        "threshold": 0.4,
+        "kind": "floor",
+        "headroom": 0.0713,
+        "passed": true,
+        "actual_percent": 47.13,
+        "threshold_percent": 40.0
+      },
+      {
+        "scope": "Use of Evidence",
+        "metric": "adjacent_agreement",
+        "actual": 0.9091,
+        "threshold": 0.85,
+        "kind": "floor",
+        "headroom": 0.0591,
+        "passed": true,
+        "actual_percent": 90.91,
+        "threshold_percent": 85.0
+      },
+      {
+        "scope": "Use of Evidence",
+        "metric": "mae",
+        "actual": 0.6364,
+        "threshold": 0.72,
+        "kind": "ceiling",
+        "headroom": 0.0836,
+        "passed": true,
+        "actual_percent": null,
+        "threshold_percent": null
+      },
+      {
+        "scope": "Use of Evidence",
+        "metric": "qwk",
+        "actual": 0.7632,
+        "threshold": 0.68,
+        "kind": "floor",
+        "headroom": 0.0832,
+        "passed": true,
+        "actual_percent": 76.32,
+        "threshold_percent": 68.0
+      },
+      {
+        "scope": "Counterargument",
+        "metric": "adjacent_agreement",
+        "actual": 0.8636,
+        "threshold": 0.8,
+        "kind": "floor",
+        "headroom": 0.0636,
+        "passed": true,
+        "actual_percent": 86.36,
+        "threshold_percent": 80.0
+      },
+      {
+        "scope": "Counterargument",
+        "metric": "mae",
+        "actual": 0.7727,
+        "threshold": 0.9,
+        "kind": "ceiling",
+        "headroom": 0.1273,
+        "passed": true,
+        "actual_percent": null,
+        "threshold_percent": null
+      },
+      {
+        "scope": "Counterargument",
+        "metric": "qwk",
+        "actual": 0.6796,
+        "threshold": 0.6,
+        "kind": "floor",
+        "headroom": 0.0796,
+        "passed": true,
+        "actual_percent": 67.96,
+        "threshold_percent": 60.0
+      },
+      {
+        "scope": "Language & Conventions",
+        "metric": "adjacent_agreement",
+        "actual": 0.8636,
+        "threshold": 0.8,
+        "kind": "floor",
+        "headroom": 0.0636,
+        "passed": true,
+        "actual_percent": 86.36,
+        "threshold_percent": 80.0
+      },
+      {
+        "scope": "Language & Conventions",
+        "metric": "mae",
+        "actual": 0.9091,
+        "threshold": 1.02,
+        "kind": "ceiling",
+        "headroom": 0.1109,
+        "passed": true,
+        "actual_percent": null,
+        "threshold_percent": null
+      },
+      {
+        "scope": "Language & Conventions",
+        "metric": "qwk",
+        "actual": 0.2343,
+        "threshold": 0.18,
+        "kind": "floor",
+        "headroom": 0.0543,
+        "passed": true,
+        "actual_percent": 23.43,
+        "threshold_percent": 18.0
+      }
+    ],
+    "failures": []
+  }
+}

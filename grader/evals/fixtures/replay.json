@@ -1,0 +1,2878 @@
+{
+  "a1-01": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 163,
+            "quote": "A four-day school week is the right choice for our district because it protects instructional time, improves attendance, and gives families a predictable schedule."
+          },
+          {
+            "start": 320,
+            "end": 468,
+            "quote": "A district in Colorado reported that chronic absenteeism fell by 11 percent after it moved to a four-day schedule, according to a 2023 state review."
+          }
+        ],
+        "confidence": 0.84
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 163,
+            "quote": "A four-day school week is the right choice for our district because it protects instructional time, improves attendance, and gives families a predictable schedule."
+          },
+          {
+            "start": 320,
+            "end": 468,
+            "quote": "A district in Colorado reported that chronic absenteeism fell by 11 percent after it moved to a four-day schedule, according to a 2023 state review."
+          }
+        ],
+        "confidence": 0.91
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 163,
+            "quote": "A four-day school week is the right choice for our district because it protects instructional time, improves attendance, and gives families a predictable schedule."
+          },
+          {
+            "start": 320,
+            "end": 468,
+            "quote": "A district in Colorado reported that chronic absenteeism fell by 11 percent after it moved to a four-day schedule, according to a 2023 state review."
+          }
+        ],
+        "confidence": 0.89
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 163,
+            "quote": "A four-day school week is the right choice for our district because it protects instructional time, improves attendance, and gives families a predictable schedule."
+          },
+          {
+            "start": 320,
+            "end": 468,
+            "quote": "A district in Colorado reported that chronic absenteeism fell by 11 percent after it moved to a four-day schedule, according to a 2023 state review."
+          }
+        ],
+        "confidence": 0.87
+      }
+    ]
+  },
+  "a1-02": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 192,
+            "quote": "The school board should reject a four-day school week because it would widen the achievement gap, strain working families, and cut the instructional minutes that struggling students need most."
+          },
+          {
+            "start": 193,
+            "end": 324,
+            "quote": "A shorter week may save money, but it does so by shifting costs onto parents and onto the students least able to make up lost time."
+          }
+        ],
+        "confidence": 0.91
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 192,
+            "quote": "The school board should reject a four-day school week because it would widen the achievement gap, strain working families, and cut the instructional minutes that struggling students need most."
+          },
+          {
+            "start": 193,
+            "end": 324,
+            "quote": "A shorter week may save money, but it does so by shifting costs onto parents and onto the students least able to make up lost time."
+          }
+        ],
+        "confidence": 0.94
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 192,
+            "quote": "The school board should reject a four-day school week because it would widen the achievement gap, strain working families, and cut the instructional minutes that struggling students need most."
+          },
+          {
+            "start": 193,
+            "end": 324,
+            "quote": "A shorter week may save money, but it does so by shifting costs onto parents and onto the students least able to make up lost time."
+          }
+        ],
+        "confidence": 0.81
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 192,
+            "quote": "The school board should reject a four-day school week because it would widen the achievement gap, strain working families, and cut the instructional minutes that struggling students need most."
+          },
+          {
+            "start": 193,
+            "end": 324,
+            "quote": "A shorter week may save money, but it does so by shifting costs onto parents and onto the students least able to make up lost time."
+          }
+        ],
+        "confidence": 0.93
+      }
+    ]
+  },
+  "a1-03": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 168,
+            "quote": "Our rural district should adopt a four-day school week because the current five-day calendar wastes instructional time on Fridays and makes it hard to recruit teachers."
+          },
+          {
+            "start": 284,
+            "end": 396,
+            "quote": "Last year, 22 percent of our students were absent on at least 15 Fridays, compared with 9 percent on other days."
+          }
+        ],
+        "confidence": 0.85
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 168,
+            "quote": "Our rural district should adopt a four-day school week because the current five-day calendar wastes instructional time on Fridays and makes it hard to recruit teachers."
+          },
+          {
+            "start": 284,
+            "end": 396,
+            "quote": "Last year, 22 percent of our students were absent on at least 15 Fridays, compared with 9 percent on other days."
+          }
+        ],
+        "confidence": 0.89
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 168,
+            "quote": "Our rural district should adopt a four-day school week because the current five-day calendar wastes instructional time on Fridays and makes it hard to recruit teachers."
+          },
+          {
+            "start": 284,
+            "end": 396,
+            "quote": "Last year, 22 percent of our students were absent on at least 15 Fridays, compared with 9 percent on other days."
+          }
+        ],
+        "confidence": 0.82
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 168,
+            "quote": "Our rural district should adopt a four-day school week because the current five-day calendar wastes instructional time on Fridays and makes it hard to recruit teachers."
+          },
+          {
+            "start": 284,
+            "end": 396,
+            "quote": "Last year, 22 percent of our students were absent on at least 15 Fridays, compared with 9 percent on other days."
+          }
+        ],
+        "confidence": 0.86
+      }
+    ]
+  },
+  "a1-04": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 128,
+            "quote": "A four-day school week would hurt the students who most need school: those who rely on meals, supervision, and a stable routine."
+          },
+          {
+            "start": 263,
+            "end": 354,
+            "quote": "Our district serves 1,900 students, and 41 percent qualify for free or reduced-price lunch."
+          }
+        ],
+        "confidence": 0.81
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 128,
+            "quote": "A four-day school week would hurt the students who most need school: those who rely on meals, supervision, and a stable routine."
+          },
+          {
+            "start": 263,
+            "end": 354,
+            "quote": "Our district serves 1,900 students, and 41 percent qualify for free or reduced-price lunch."
+          }
+        ],
+        "confidence": 0.87
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 128,
+            "quote": "A four-day school week would hurt the students who most need school: those who rely on meals, supervision, and a stable routine."
+          },
+          {
+            "start": 263,
+            "end": 354,
+            "quote": "Our district serves 1,900 students, and 41 percent qualify for free or reduced-price lunch."
+          }
+        ],
+        "confidence": 0.91
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 128,
+            "quote": "A four-day school week would hurt the students who most need school: those who rely on meals, supervision, and a stable routine."
+          },
+          {
+            "start": 263,
+            "end": 354,
+            "quote": "Our district serves 1,900 students, and 41 percent qualify for free or reduced-price lunch."
+          }
+        ],
+        "confidence": 0.92
+      }
+    ]
+  },
+  "a1-05": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 188,
+            "quote": "The district should move to a four-day school week because it can save money without cutting classrooms, and because the savings can be redirected into the programs students actually need."
+          },
+          {
+            "start": 226,
+            "end": 255,
+            "quote": "The district spends about $1."
+          }
+        ],
+        "confidence": 0.92
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 188,
+            "quote": "The district should move to a four-day school week because it can save money without cutting classrooms, and because the savings can be redirected into the programs students actually need."
+          },
+          {
+            "start": 226,
+            "end": 255,
+            "quote": "The district spends about $1."
+          }
+        ],
+        "confidence": 0.84
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 188,
+            "quote": "The district should move to a four-day school week because it can save money without cutting classrooms, and because the savings can be redirected into the programs students actually need."
+          },
+          {
+            "start": 226,
+            "end": 255,
+            "quote": "The district spends about $1."
+          }
+        ],
+        "confidence": 0.82
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 188,
+            "quote": "The district should move to a four-day school week because it can save money without cutting classrooms, and because the savings can be redirected into the programs students actually need."
+          },
+          {
+            "start": 226,
+            "end": 255,
+            "quote": "The district spends about $1."
+          }
+        ],
+        "confidence": 0.92
+      }
+    ]
+  },
+  "a1-06": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 139,
+            "quote": "The four-day school week is an appealing budget fix that quietly transfers costs to families and reduces the time students spend in school."
+          }
+        ],
+        "confidence": 0.88
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 139,
+            "quote": "The four-day school week is an appealing budget fix that quietly transfers costs to families and reduces the time students spend in school."
+          }
+        ],
+        "confidence": 0.94
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 139,
+            "quote": "The four-day school week is an appealing budget fix that quietly transfers costs to families and reduces the time students spend in school."
+          }
+        ],
+        "confidence": 0.86
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 139,
+            "quote": "The four-day school week is an appealing budget fix that quietly transfers costs to families and reduces the time students spend in school."
+          }
+        ],
+        "confidence": 0.91
+      }
+    ]
+  },
+  "a1-07": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 109,
+            "quote": "I think our school should try a four-day week because students are tired and teachers need more time to plan."
+          }
+        ],
+        "confidence": 0.87
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 109,
+            "quote": "I think our school should try a four-day week because students are tired and teachers need more time to plan."
+          }
+        ],
+        "confidence": 0.93
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 109,
+            "quote": "I think our school should try a four-day week because students are tired and teachers need more time to plan."
+          }
+        ],
+        "confidence": 0.91
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 109,
+            "quote": "I think our school should try a four-day week because students are tired and teachers need more time to plan."
+          }
+        ],
+        "confidence": 0.87
+      }
+    ]
+  },
+  "a1-08": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 82,
+            "quote": "A four-day school week is a good idea because it would help students and teachers."
+          }
+        ],
+        "confidence": 0.9
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 82,
+            "quote": "A four-day school week is a good idea because it would help students and teachers."
+          }
+        ],
+        "confidence": 0.92
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 82,
+            "quote": "A four-day school week is a good idea because it would help students and teachers."
+          }
+        ],
+        "confidence": 0.91
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 82,
+            "quote": "A four-day school week is a good idea because it would help students and teachers."
+          }
+        ],
+        "confidence": 0.88
+      }
+    ]
+  },
+  "a1-09": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 57,
+            "quote": "Our district should not switch to a four-day school week."
+          },
+          {
+            "start": 371,
+            "end": 466,
+            "quote": "A survey at our school last year found that most parents were against the idea for this reason."
+          }
+        ],
+        "confidence": 0.86
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 57,
+            "quote": "Our district should not switch to a four-day school week."
+          },
+          {
+            "start": 371,
+            "end": 466,
+            "quote": "A survey at our school last year found that most parents were against the idea for this reason."
+          }
+        ],
+        "confidence": 0.82
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 57,
+            "quote": "Our district should not switch to a four-day school week."
+          },
+          {
+            "start": 371,
+            "end": 466,
+            "quote": "A survey at our school last year found that most parents were against the idea for this reason."
+          }
+        ],
+        "confidence": 0.9
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 57,
+            "quote": "Our district should not switch to a four-day school week."
+          },
+          {
+            "start": 371,
+            "end": 466,
+            "quote": "A survey at our school last year found that most parents were against the idea for this reason."
+          }
+        ],
+        "confidence": 0.84
+      }
+    ]
+  },
+  "a1-10": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 70,
+            "quote": "I believe a four-day school week would be beneficial for our district."
+          }
+        ],
+        "confidence": 0.9
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 70,
+            "quote": "I believe a four-day school week would be beneficial for our district."
+          }
+        ],
+        "confidence": 0.82
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 70,
+            "quote": "I believe a four-day school week would be beneficial for our district."
+          }
+        ],
+        "confidence": 0.91
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 70,
+            "quote": "I believe a four-day school week would be beneficial for our district."
+          }
+        ],
+        "confidence": 0.82
+      }
+    ]
+  },
+  "a1-11": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 54,
+            "quote": "I do not think our school should have a four-day week."
+          },
+          {
+            "start": 342,
+            "end": 416,
+            "quote": "The school would have to do something about that, and it would cost money."
+          }
+        ],
+        "confidence": 0.89
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 54,
+            "quote": "I do not think our school should have a four-day week."
+          },
+          {
+            "start": 342,
+            "end": 416,
+            "quote": "The school would have to do something about that, and it would cost money."
+          }
+        ],
+        "confidence": 0.88
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 54,
+            "quote": "I do not think our school should have a four-day week."
+          },
+          {
+            "start": 342,
+            "end": 416,
+            "quote": "The school would have to do something about that, and it would cost money."
+          }
+        ],
+        "confidence": 0.85
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 54,
+            "quote": "I do not think our school should have a four-day week."
+          },
+          {
+            "start": 342,
+            "end": 416,
+            "quote": "The school would have to do something about that, and it would cost money."
+          }
+        ],
+        "confidence": 0.83
+      }
+    ]
+  },
+  "a1-12": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 64,
+            "quote": "A four-day school week would be a smart change for our district."
+          },
+          {
+            "start": 208,
+            "end": 249,
+            "quote": "Cutting one day would reduce those costs."
+          }
+        ],
+        "confidence": 0.84
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 64,
+            "quote": "A four-day school week would be a smart change for our district."
+          },
+          {
+            "start": 208,
+            "end": 249,
+            "quote": "Cutting one day would reduce those costs."
+          }
+        ],
+        "confidence": 0.8
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 64,
+            "quote": "A four-day school week would be a smart change for our district."
+          },
+          {
+            "start": 208,
+            "end": 249,
+            "quote": "Cutting one day would reduce those costs."
+          }
+        ],
+        "confidence": 0.94
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 64,
+            "quote": "A four-day school week would be a smart change for our district."
+          },
+          {
+            "start": 208,
+            "end": 249,
+            "quote": "Cutting one day would reduce those costs."
+          }
+        ],
+        "confidence": 0.87
+      }
+    ]
+  },
+  "a1-13": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 30,
+            "quote": "Four day school weeks are bad."
+          }
+        ],
+        "confidence": 0.86
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 30,
+            "quote": "Four day school weeks are bad."
+          }
+        ],
+        "confidence": 0.9
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 30,
+            "quote": "Four day school weeks are bad."
+          }
+        ],
+        "confidence": 0.85
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 30,
+            "quote": "Four day school weeks are bad."
+          }
+        ],
+        "confidence": 0.93
+      }
+    ]
+  },
+  "a1-14": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 127,
+            "quote": "I support a four-day school week because it would give students and teachers a break while keeping the same amount of learning."
+          }
+        ],
+        "confidence": 0.81
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 127,
+            "quote": "I support a four-day school week because it would give students and teachers a break while keeping the same amount of learning."
+          }
+        ],
+        "confidence": 0.85
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 127,
+            "quote": "I support a four-day school week because it would give students and teachers a break while keeping the same amount of learning."
+          }
+        ],
+        "confidence": 0.82
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 127,
+            "quote": "I support a four-day school week because it would give students and teachers a break while keeping the same amount of learning."
+          }
+        ],
+        "confidence": 0.82
+      }
+    ]
+  },
+  "a1-15": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 70,
+            "quote": "Four day school week is good because students are tired and need rest."
+          }
+        ],
+        "confidence": 0.8
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 70,
+            "quote": "Four day school week is good because students are tired and need rest."
+          }
+        ],
+        "confidence": 0.8
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 70,
+            "quote": "Four day school week is good because students are tired and need rest."
+          }
+        ],
+        "confidence": 0.88
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 70,
+            "quote": "Four day school week is good because students are tired and need rest."
+          }
+        ],
+        "confidence": 0.87
+      }
+    ]
+  },
+  "a1-16": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 36,
+            "quote": "I think four day school is not good."
+          }
+        ],
+        "confidence": 0.9
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 36,
+            "quote": "I think four day school is not good."
+          }
+        ],
+        "confidence": 0.84
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 36,
+            "quote": "I think four day school is not good."
+          }
+        ],
+        "confidence": 0.94
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 36,
+            "quote": "I think four day school is not good."
+          }
+        ],
+        "confidence": 0.92
+      }
+    ]
+  },
+  "a1-17": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 39,
+            "quote": "I think we should have a four day week."
+          }
+        ],
+        "confidence": 0.86
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 39,
+            "quote": "I think we should have a four day week."
+          }
+        ],
+        "confidence": 0.82
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 39,
+            "quote": "I think we should have a four day week."
+          }
+        ],
+        "confidence": 0.93
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 39,
+            "quote": "I think we should have a four day week."
+          }
+        ],
+        "confidence": 0.82
+      }
+    ]
+  },
+  "a1-18": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 30,
+            "quote": "Four day week is bad for kids."
+          }
+        ],
+        "confidence": 0.93
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 30,
+            "quote": "Four day week is bad for kids."
+          }
+        ],
+        "confidence": 0.92
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 30,
+            "quote": "Four day week is bad for kids."
+          }
+        ],
+        "confidence": 0.8
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 30,
+            "quote": "Four day week is bad for kids."
+          }
+        ],
+        "confidence": 0.82
+      }
+    ]
+  },
+  "a1-19": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 50,
+            "quote": "The cafeteria food at our school is not very good."
+          }
+        ],
+        "confidence": 0.81
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 50,
+            "quote": "The cafeteria food at our school is not very good."
+          }
+        ],
+        "confidence": 0.89
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 50,
+            "quote": "The cafeteria food at our school is not very good."
+          }
+        ],
+        "confidence": 0.8
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 50,
+            "quote": "The cafeteria food at our school is not very good."
+          }
+        ],
+        "confidence": 0.9
+      }
+    ]
+  },
+  "a1-20": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 42,
+            "quote": "Our football team should get new uniforms."
+          }
+        ],
+        "confidence": 0.92
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 42,
+            "quote": "Our football team should get new uniforms."
+          }
+        ],
+        "confidence": 0.8
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 42,
+            "quote": "Our football team should get new uniforms."
+          }
+        ],
+        "confidence": 0.84
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 42,
+            "quote": "Our football team should get new uniforms."
+          }
+        ],
+        "confidence": 0.9
+      }
+    ]
+  },
+  "a1-21": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 63,
+            "quote": "I think a four day week is good because everyone needs a break."
+          }
+        ],
+        "confidence": 0.9
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 63,
+            "quote": "I think a four day week is good because everyone needs a break."
+          }
+        ],
+        "confidence": 0.84
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 63,
+            "quote": "I think a four day week is good because everyone needs a break."
+          }
+        ],
+        "confidence": 0.82
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 63,
+            "quote": "I think a four day week is good because everyone needs a break."
+          }
+        ],
+        "confidence": 0.91
+      }
+    ]
+  },
+  "a1-22": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440101",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [],
+        "confidence": 0.9
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440102",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [],
+        "confidence": 0.84
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440103",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [],
+        "confidence": 0.8
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440104",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [],
+        "confidence": 0.82
+      }
+    ]
+  },
+  "a2-01": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 124,
+            "quote": "I am writing to ask the council to fund a protected bike lane network on Fifth, Market, and Oak Streets."
+          },
+          {
+            "start": 297,
+            "end": 436,
+            "quote": "City collision data show 47 injuries involving cyclists in the last three years, and 31 of those occurred on the three streets named above."
+          }
+        ],
+        "confidence": 0.84
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 124,
+            "quote": "I am writing to ask the council to fund a protected bike lane network on Fifth, Market, and Oak Streets."
+          },
+          {
+            "start": 297,
+            "end": 436,
+            "quote": "City collision data show 47 injuries involving cyclists in the last three years, and 31 of those occurred on the three streets named above."
+          }
+        ],
+        "confidence": 0.8
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 124,
+            "quote": "I am writing to ask the council to fund a protected bike lane network on Fifth, Market, and Oak Streets."
+          },
+          {
+            "start": 297,
+            "end": 436,
+            "quote": "City collision data show 47 injuries involving cyclists in the last three years, and 31 of those occurred on the three streets named above."
+          }
+        ],
+        "confidence": 0.87
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 124,
+            "quote": "I am writing to ask the council to fund a protected bike lane network on Fifth, Market, and Oak Streets."
+          },
+          {
+            "start": 297,
+            "end": 436,
+            "quote": "City collision data show 47 injuries involving cyclists in the last three years, and 31 of those occurred on the three streets named above."
+          }
+        ],
+        "confidence": 0.8
+      }
+    ]
+  },
+  "a2-02": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 22,
+            "end": 159,
+            "quote": "I urge the city to launch a community solar program on the roofs of the public library, the two fire stations, and the maintenance depot."
+          },
+          {
+            "start": 260,
+            "end": 392,
+            "quote": "8 megawatt program would lower those bills and give residents a way to buy clean power without installing panels on their own homes."
+          }
+        ],
+        "confidence": 0.84
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 22,
+            "end": 159,
+            "quote": "I urge the city to launch a community solar program on the roofs of the public library, the two fire stations, and the maintenance depot."
+          },
+          {
+            "start": 260,
+            "end": 392,
+            "quote": "8 megawatt program would lower those bills and give residents a way to buy clean power without installing panels on their own homes."
+          }
+        ],
+        "confidence": 0.9
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 22,
+            "end": 159,
+            "quote": "I urge the city to launch a community solar program on the roofs of the public library, the two fire stations, and the maintenance depot."
+          },
+          {
+            "start": 260,
+            "end": 392,
+            "quote": "8 megawatt program would lower those bills and give residents a way to buy clean power without installing panels on their own homes."
+          }
+        ],
+        "confidence": 0.84
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 22,
+            "end": 159,
+            "quote": "I urge the city to launch a community solar program on the roofs of the public library, the two fire stations, and the maintenance depot."
+          },
+          {
+            "start": 260,
+            "end": 392,
+            "quote": "8 megawatt program would lower those bills and give residents a way to buy clean power without installing panels on their own homes."
+          }
+        ],
+        "confidence": 0.84
+      }
+    ]
+  },
+  "a2-03": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 102,
+            "quote": "Please expand curbside composting to every single-family neighborhood in the city."
+          },
+          {
+            "start": 373,
+            "end": 404,
+            "quote": "The pilot data are encouraging."
+          }
+        ],
+        "confidence": 0.93
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 102,
+            "quote": "Please expand curbside composting to every single-family neighborhood in the city."
+          },
+          {
+            "start": 373,
+            "end": 404,
+            "quote": "The pilot data are encouraging."
+          }
+        ],
+        "confidence": 0.9
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 102,
+            "quote": "Please expand curbside composting to every single-family neighborhood in the city."
+          },
+          {
+            "start": 373,
+            "end": 404,
+            "quote": "The pilot data are encouraging."
+          }
+        ],
+        "confidence": 0.93
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 102,
+            "quote": "Please expand curbside composting to every single-family neighborhood in the city."
+          },
+          {
+            "start": 373,
+            "end": 404,
+            "quote": "The pilot data are encouraging."
+          }
+        ],
+        "confidence": 0.83
+      }
+    ]
+  },
+  "a2-04": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 121,
+            "quote": "I am writing to propose a targeted tree-planting program in the Eastside and Riverbend neighborhoods."
+          },
+          {
+            "start": 220,
+            "end": 370,
+            "quote": "Planting 1,200 shade trees over three years would lower heat exposure, reduce stormwater runoff, and improve air quality where residents need it most."
+          }
+        ],
+        "confidence": 0.91
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 121,
+            "quote": "I am writing to propose a targeted tree-planting program in the Eastside and Riverbend neighborhoods."
+          },
+          {
+            "start": 220,
+            "end": 370,
+            "quote": "Planting 1,200 shade trees over three years would lower heat exposure, reduce stormwater runoff, and improve air quality where residents need it most."
+          }
+        ],
+        "confidence": 0.85
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 121,
+            "quote": "I am writing to propose a targeted tree-planting program in the Eastside and Riverbend neighborhoods."
+          },
+          {
+            "start": 220,
+            "end": 370,
+            "quote": "Planting 1,200 shade trees over three years would lower heat exposure, reduce stormwater runoff, and improve air quality where residents need it most."
+          }
+        ],
+        "confidence": 0.88
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 121,
+            "quote": "I am writing to propose a targeted tree-planting program in the Eastside and Riverbend neighborhoods."
+          },
+          {
+            "start": 220,
+            "end": 370,
+            "quote": "Planting 1,200 shade trees over three years would lower heat exposure, reduce stormwater runoff, and improve air quality where residents need it most."
+          }
+        ],
+        "confidence": 0.9
+      }
+    ]
+  },
+  "a2-05": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 22,
+            "end": 91,
+            "quote": "The city should replace its oldest diesel buses with electric models."
+          },
+          {
+            "start": 242,
+            "end": 346,
+            "quote": "Electrifying those routes first would improve air quality for children and reduce the city's fuel costs."
+          }
+        ],
+        "confidence": 0.87
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 22,
+            "end": 91,
+            "quote": "The city should replace its oldest diesel buses with electric models."
+          },
+          {
+            "start": 242,
+            "end": 346,
+            "quote": "Electrifying those routes first would improve air quality for children and reduce the city's fuel costs."
+          }
+        ],
+        "confidence": 0.94
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 22,
+            "end": 91,
+            "quote": "The city should replace its oldest diesel buses with electric models."
+          },
+          {
+            "start": 242,
+            "end": 346,
+            "quote": "Electrifying those routes first would improve air quality for children and reduce the city's fuel costs."
+          }
+        ],
+        "confidence": 0.87
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 22,
+            "end": 91,
+            "quote": "The city should replace its oldest diesel buses with electric models."
+          },
+          {
+            "start": 242,
+            "end": 346,
+            "quote": "Electrifying those routes first would improve air quality for children and reduce the city's fuel costs."
+          }
+        ],
+        "confidence": 0.94
+      }
+    ]
+  },
+  "a2-06": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 149,
+            "quote": "I propose that the city install rain gardens and permeable pavement along Mill Creek, especially near the Maple Avenue underpass."
+          },
+          {
+            "start": 254,
+            "end": 377,
+            "quote": "Green stormwater infrastructure would reduce flooding, improve water quality, and cost less than expanding the storm drain."
+          }
+        ],
+        "confidence": 0.9
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 149,
+            "quote": "I propose that the city install rain gardens and permeable pavement along Mill Creek, especially near the Maple Avenue underpass."
+          },
+          {
+            "start": 254,
+            "end": 377,
+            "quote": "Green stormwater infrastructure would reduce flooding, improve water quality, and cost less than expanding the storm drain."
+          }
+        ],
+        "confidence": 0.86
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 4,
+        "rationale": "Synthetic replay fixture: an exemplary, well-supported response.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 149,
+            "quote": "I propose that the city install rain gardens and permeable pavement along Mill Creek, especially near the Maple Avenue underpass."
+          },
+          {
+            "start": 254,
+            "end": 377,
+            "quote": "Green stormwater infrastructure would reduce flooding, improve water quality, and cost less than expanding the storm drain."
+          }
+        ],
+        "confidence": 0.8
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 149,
+            "quote": "I propose that the city install rain gardens and permeable pavement along Mill Creek, especially near the Maple Avenue underpass."
+          },
+          {
+            "start": 254,
+            "end": 377,
+            "quote": "Green stormwater infrastructure would reduce flooding, improve water quality, and cost less than expanding the storm drain."
+          }
+        ],
+        "confidence": 0.83
+      }
+    ]
+  },
+  "a2-07": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 73,
+            "quote": "I think the city should add more bike lanes downtown."
+          },
+          {
+            "start": 393,
+            "end": 449,
+            "quote": "The cost is probably high but it is worth it for safety."
+          }
+        ],
+        "confidence": 0.93
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 73,
+            "quote": "I think the city should add more bike lanes downtown."
+          },
+          {
+            "start": 393,
+            "end": 449,
+            "quote": "The cost is probably high but it is worth it for safety."
+          }
+        ],
+        "confidence": 0.89
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 73,
+            "quote": "I think the city should add more bike lanes downtown."
+          },
+          {
+            "start": 393,
+            "end": 449,
+            "quote": "The cost is probably high but it is worth it for safety."
+          }
+        ],
+        "confidence": 0.81
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 73,
+            "quote": "I think the city should add more bike lanes downtown."
+          },
+          {
+            "start": 393,
+            "end": 449,
+            "quote": "The cost is probably high but it is worth it for safety."
+          }
+        ],
+        "confidence": 0.87
+      }
+    ]
+  },
+  "a2-08": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 76,
+            "quote": "I am writing to ask you to do more about climate change."
+          },
+          {
+            "start": 396,
+            "end": 455,
+            "quote": "It might cost money at first but it could save money later."
+          }
+        ],
+        "confidence": 0.84
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 76,
+            "quote": "I am writing to ask you to do more about climate change."
+          },
+          {
+            "start": 396,
+            "end": 455,
+            "quote": "It might cost money at first but it could save money later."
+          }
+        ],
+        "confidence": 0.87
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 76,
+            "quote": "I am writing to ask you to do more about climate change."
+          },
+          {
+            "start": 396,
+            "end": 455,
+            "quote": "It might cost money at first but it could save money later."
+          }
+        ],
+        "confidence": 0.84
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 76,
+            "quote": "I am writing to ask you to do more about climate change."
+          },
+          {
+            "start": 396,
+            "end": 455,
+            "quote": "It might cost money at first but it could save money later."
+          }
+        ],
+        "confidence": 0.9
+      }
+    ]
+  },
+  "a2-09": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 22,
+            "end": 108,
+            "quote": "I am writing to support a city program that would help residents install solar panels."
+          }
+        ],
+        "confidence": 0.92
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 22,
+            "end": 108,
+            "quote": "I am writing to support a city program that would help residents install solar panels."
+          }
+        ],
+        "confidence": 0.91
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 22,
+            "end": 108,
+            "quote": "I am writing to support a city program that would help residents install solar panels."
+          }
+        ],
+        "confidence": 0.84
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 22,
+            "end": 108,
+            "quote": "I am writing to support a city program that would help residents install solar panels."
+          }
+        ],
+        "confidence": 0.81
+      }
+    ]
+  },
+  "a2-10": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 71,
+            "quote": "I think the city should start a composting program."
+          },
+          {
+            "start": 260,
+            "end": 325,
+            "quote": "It would cost some money but it would also save money on garbage."
+          }
+        ],
+        "confidence": 0.8
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 71,
+            "quote": "I think the city should start a composting program."
+          },
+          {
+            "start": 260,
+            "end": 325,
+            "quote": "It would cost some money but it would also save money on garbage."
+          }
+        ],
+        "confidence": 0.89
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 71,
+            "quote": "I think the city should start a composting program."
+          },
+          {
+            "start": 260,
+            "end": 325,
+            "quote": "It would cost some money but it would also save money on garbage."
+          }
+        ],
+        "confidence": 0.8
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 71,
+            "quote": "I think the city should start a composting program."
+          },
+          {
+            "start": 260,
+            "end": 325,
+            "quote": "It would cost some money but it would also save money on garbage."
+          }
+        ],
+        "confidence": 0.92
+      }
+    ]
+  },
+  "a2-11": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 103,
+            "quote": "I am writing to propose that the city replace its diesel buses with electric buses."
+          },
+          {
+            "start": 371,
+            "end": 442,
+            "quote": "Even if it costs more at first, it is a good investment for the future."
+          }
+        ],
+        "confidence": 0.93
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 103,
+            "quote": "I am writing to propose that the city replace its diesel buses with electric buses."
+          },
+          {
+            "start": 371,
+            "end": 442,
+            "quote": "Even if it costs more at first, it is a good investment for the future."
+          }
+        ],
+        "confidence": 0.83
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 103,
+            "quote": "I am writing to propose that the city replace its diesel buses with electric buses."
+          },
+          {
+            "start": 371,
+            "end": 442,
+            "quote": "Even if it costs more at first, it is a good investment for the future."
+          }
+        ],
+        "confidence": 0.87
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 103,
+            "quote": "I am writing to propose that the city replace its diesel buses with electric buses."
+          },
+          {
+            "start": 371,
+            "end": 442,
+            "quote": "Even if it costs more at first, it is a good investment for the future."
+          }
+        ],
+        "confidence": 0.81
+      }
+    ]
+  },
+  "a2-12": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 66,
+            "quote": "I think we should have more trees in the city."
+          }
+        ],
+        "confidence": 0.86
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 66,
+            "quote": "I think we should have more trees in the city."
+          }
+        ],
+        "confidence": 0.85
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 66,
+            "quote": "I think we should have more trees in the city."
+          }
+        ],
+        "confidence": 0.8
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 66,
+            "quote": "I think we should have more trees in the city."
+          }
+        ],
+        "confidence": 0.9
+      }
+    ]
+  },
+  "a2-13": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 91,
+            "quote": "Dear City Council, I think the city should do something about the flooding on Maple Avenue."
+          }
+        ],
+        "confidence": 0.8
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 91,
+            "quote": "Dear City Council, I think the city should do something about the flooding on Maple Avenue."
+          }
+        ],
+        "confidence": 0.83
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 91,
+            "quote": "Dear City Council, I think the city should do something about the flooding on Maple Avenue."
+          }
+        ],
+        "confidence": 0.86
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 91,
+            "quote": "Dear City Council, I think the city should do something about the flooding on Maple Avenue."
+          }
+        ],
+        "confidence": 0.93
+      }
+    ]
+  },
+  "a2-14": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 63,
+            "quote": "I am writing about the city's climate plan."
+          },
+          {
+            "start": 240,
+            "end": 286,
+            "quote": "Some people will say free buses cost too much."
+          }
+        ],
+        "confidence": 0.93
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 63,
+            "quote": "I am writing about the city's climate plan."
+          },
+          {
+            "start": 240,
+            "end": 286,
+            "quote": "Some people will say free buses cost too much."
+          }
+        ],
+        "confidence": 0.84
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 63,
+            "quote": "I am writing about the city's climate plan."
+          },
+          {
+            "start": 240,
+            "end": 286,
+            "quote": "Some people will say free buses cost too much."
+          }
+        ],
+        "confidence": 0.92
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 3,
+        "rationale": "Synthetic replay fixture: a proficient response that meets the criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 63,
+            "quote": "I am writing about the city's climate plan."
+          },
+          {
+            "start": 240,
+            "end": 286,
+            "quote": "Some people will say free buses cost too much."
+          }
+        ],
+        "confidence": 0.83
+      }
+    ]
+  },
+  "a2-15": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 19,
+            "end": 59,
+            "quote": "I think you should help the environment."
+          },
+          {
+            "start": 187,
+            "end": 237,
+            "quote": "I dont know how much it costs but it is important."
+          }
+        ],
+        "confidence": 0.83
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 19,
+            "end": 59,
+            "quote": "I think you should help the environment."
+          },
+          {
+            "start": 187,
+            "end": 237,
+            "quote": "I dont know how much it costs but it is important."
+          }
+        ],
+        "confidence": 0.82
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 19,
+            "end": 59,
+            "quote": "I think you should help the environment."
+          },
+          {
+            "start": 187,
+            "end": 237,
+            "quote": "I dont know how much it costs but it is important."
+          }
+        ],
+        "confidence": 0.81
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 19,
+            "end": 59,
+            "quote": "I think you should help the environment."
+          },
+          {
+            "start": 187,
+            "end": 237,
+            "quote": "I dont know how much it costs but it is important."
+          }
+        ],
+        "confidence": 0.82
+      }
+    ]
+  },
+  "a2-16": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 123,
+            "quote": "Dear City Council, I think we should have more bike lanes because bikes are good for the environment and it is fun to ride."
+          },
+          {
+            "start": 229,
+            "end": 270,
+            "quote": "I know it costs money but it is worth it."
+          }
+        ],
+        "confidence": 0.91
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 123,
+            "quote": "Dear City Council, I think we should have more bike lanes because bikes are good for the environment and it is fun to ride."
+          },
+          {
+            "start": 229,
+            "end": 270,
+            "quote": "I know it costs money but it is worth it."
+          }
+        ],
+        "confidence": 0.92
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 123,
+            "quote": "Dear City Council, I think we should have more bike lanes because bikes are good for the environment and it is fun to ride."
+          },
+          {
+            "start": 229,
+            "end": 270,
+            "quote": "I know it costs money but it is worth it."
+          }
+        ],
+        "confidence": 0.93
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 123,
+            "quote": "Dear City Council, I think we should have more bike lanes because bikes are good for the environment and it is fun to ride."
+          },
+          {
+            "start": 229,
+            "end": 270,
+            "quote": "I know it costs money but it is worth it."
+          }
+        ],
+        "confidence": 0.87
+      }
+    ]
+  },
+  "a2-17": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 69,
+            "quote": "Dear City Council, the city should recycle more and use less plastic."
+          }
+        ],
+        "confidence": 0.88
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 69,
+            "quote": "Dear City Council, the city should recycle more and use less plastic."
+          }
+        ],
+        "confidence": 0.94
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 69,
+            "quote": "Dear City Council, the city should recycle more and use less plastic."
+          }
+        ],
+        "confidence": 0.83
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 69,
+            "quote": "Dear City Council, the city should recycle more and use less plastic."
+          }
+        ],
+        "confidence": 0.83
+      }
+    ]
+  },
+  "a2-18": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 65,
+            "quote": "I think the city should get solar panels because it saves energy."
+          }
+        ],
+        "confidence": 0.84
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 65,
+            "quote": "I think the city should get solar panels because it saves energy."
+          }
+        ],
+        "confidence": 0.94
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 65,
+            "quote": "I think the city should get solar panels because it saves energy."
+          }
+        ],
+        "confidence": 0.83
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 65,
+            "quote": "I think the city should get solar panels because it saves energy."
+          }
+        ],
+        "confidence": 0.82
+      }
+    ]
+  },
+  "a2-19": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 66,
+            "quote": "I am writing about the potholes on Oak Street."
+          },
+          {
+            "start": 67,
+            "end": 131,
+            "quote": "My family's car was damaged last month and the repair cost $400."
+          }
+        ],
+        "confidence": 0.86
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 66,
+            "quote": "I am writing about the potholes on Oak Street."
+          },
+          {
+            "start": 67,
+            "end": 131,
+            "quote": "My family's car was damaged last month and the repair cost $400."
+          }
+        ],
+        "confidence": 0.87
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 66,
+            "quote": "I am writing about the potholes on Oak Street."
+          },
+          {
+            "start": 67,
+            "end": 131,
+            "quote": "My family's car was damaged last month and the repair cost $400."
+          }
+        ],
+        "confidence": 0.82
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 2,
+        "rationale": "Synthetic replay fixture: a developing response with partial support.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 66,
+            "quote": "I am writing about the potholes on Oak Street."
+          },
+          {
+            "start": 67,
+            "end": 131,
+            "quote": "My family's car was damaged last month and the repair cost $400."
+          }
+        ],
+        "confidence": 0.82
+      }
+    ]
+  },
+  "a2-20": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 54,
+            "quote": "I think school should start later."
+          },
+          {
+            "start": 55,
+            "end": 125,
+            "quote": "Students are always tired and it is hard to learn at 8 in the morning."
+          }
+        ],
+        "confidence": 0.93
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 54,
+            "quote": "I think school should start later."
+          },
+          {
+            "start": 55,
+            "end": 125,
+            "quote": "Students are always tired and it is hard to learn at 8 in the morning."
+          }
+        ],
+        "confidence": 0.93
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 54,
+            "quote": "I think school should start later."
+          },
+          {
+            "start": 55,
+            "end": 125,
+            "quote": "Students are always tired and it is hard to learn at 8 in the morning."
+          }
+        ],
+        "confidence": 0.92
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 20,
+            "end": 54,
+            "quote": "I think school should start later."
+          },
+          {
+            "start": 55,
+            "end": 125,
+            "quote": "Students are always tired and it is hard to learn at 8 in the morning."
+          }
+        ],
+        "confidence": 0.92
+      }
+    ]
+  },
+  "a2-21": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 55,
+            "quote": "Dear City Council, please do more about climate change."
+          }
+        ],
+        "confidence": 0.82
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 55,
+            "quote": "Dear City Council, please do more about climate change."
+          }
+        ],
+        "confidence": 0.81
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 55,
+            "quote": "Dear City Council, please do more about climate change."
+          }
+        ],
+        "confidence": 0.85
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [
+          {
+            "start": 0,
+            "end": 55,
+            "quote": "Dear City Council, please do more about climate change."
+          }
+        ],
+        "confidence": 0.93
+      }
+    ]
+  },
+  "a2-22": {
+    "criteria": [
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440201",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [],
+        "confidence": 0.81
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440202",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [],
+        "confidence": 0.93
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440203",
+        "points": 0,
+        "rationale": "Synthetic replay fixture: the submission does not demonstrate this criterion.",
+        "cited_spans": [],
+        "confidence": 0.85
+      },
+      {
+        "criterion_id": "44444444-4444-4444-8444-444444440204",
+        "points": 1,
+        "rationale": "Synthetic replay fixture: an emerging attempt is visible, but the evidence is thin.",
+        "cited_spans": [],
+        "confidence": 0.84
+      }
+    ]
+  }
+}

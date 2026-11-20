@@ -1,0 +1,320 @@
+{
+  "a1": {
+    "assignment_id": "22222222-2222-4222-8222-222222222221",
+    "title": "The Case for a Four-Day School Week",
+    "min_words": 250,
+    "criteria": [
+      {
+        "id": "44444444-4444-4444-8444-444444440101",
+        "name": "Thesis & Position",
+        "description": "States a clear, arguable position on the four-day school week and previews the reasons.",
+        "max_points": 4,
+        "level_descriptors": [
+          {
+            "label": "No evidence",
+            "level": 0,
+            "points": 0,
+            "descriptor": "No identifiable position on the four-day school week; the response may restate the prompt or drift off topic."
+          },
+          {
+            "label": "Emerging",
+            "level": 1,
+            "points": 1,
+            "descriptor": "An emerging position is hinted at but vague or contradictory; the claim is not arguable and no reasons are previewed."
+          },
+          {
+            "label": "Developing",
+            "level": 2,
+            "points": 2,
+            "descriptor": "A developing claim is present, usually in the introduction, but it is broad or partially off topic and previews reasons only loosely."
+          },
+          {
+            "label": "Proficient",
+            "level": 3,
+            "points": 3,
+            "descriptor": "A clear, arguable thesis states a position on the four-day school week and previews two or more supporting reasons."
+          },
+          {
+            "label": "Exemplary",
+            "level": 4,
+            "points": 4,
+            "descriptor": "A precise, compelling thesis takes a nuanced position, previews the strongest reasons, and frames a stake for students, families, or the district."
+          }
+        ]
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444440102",
+        "name": "Evidence & Support",
+        "description": "Uses specific evidence, examples, data, or source references and explains how each supports the claim.",
+        "max_points": 4,
+        "level_descriptors": [
+          {
+            "label": "No evidence",
+            "level": 0,
+            "points": 0,
+            "descriptor": "No evidence or examples are offered; assertions stand alone."
+          },
+          {
+            "label": "Emerging",
+            "level": 1,
+            "points": 1,
+            "descriptor": "Minimal support: one vague example or unsupported generalization, with no explanation of how it backs the claim."
+          },
+          {
+            "label": "Developing",
+            "level": 2,
+            "points": 2,
+            "descriptor": "Some relevant evidence appears, such as a personal example or statistic, but it is thin, generic, or only partly explained."
+          },
+          {
+            "label": "Proficient",
+            "level": 3,
+            "points": 3,
+            "descriptor": "Specific evidence from examples, data, or source references supports each main reason, and the writer explains the connection to the claim."
+          },
+          {
+            "label": "Exemplary",
+            "level": 4,
+            "points": 4,
+            "descriptor": "Strong, well-chosen evidence, including concrete data, sourced findings, and a counterexample, is integrated and analyzed with clear reasoning about what it proves."
+          }
+        ]
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444440103",
+        "name": "Organization & Coherence",
+        "description": "Introduces the argument, develops focused body paragraphs with transitions, and closes with a purposeful conclusion.",
+        "max_points": 4,
+        "level_descriptors": [
+          {
+            "label": "No evidence",
+            "level": 0,
+            "points": 0,
+            "descriptor": "No discernible structure; ideas appear as a single block or disconnected fragments."
+          },
+          {
+            "label": "Emerging",
+            "level": 1,
+            "points": 1,
+            "descriptor": "Emerging structure with an attempt at an introduction or conclusion, but paragraphs are missing or unrelated."
+          },
+          {
+            "label": "Developing",
+            "level": 2,
+            "points": 2,
+            "descriptor": "Developing organization with a recognizable introduction, body, and conclusion, though transitions are weak and paragraph focus drifts."
+          },
+          {
+            "label": "Proficient",
+            "level": 3,
+            "points": 3,
+            "descriptor": "Clear organization with focused body paragraphs, a conclusion, and transitions that connect reasons and evidence."
+          },
+          {
+            "label": "Exemplary",
+            "level": 4,
+            "points": 4,
+            "descriptor": "Skillful organization: the introduction frames the argument, body paragraphs build in a deliberate order, transitions are varied, and the conclusion synthesizes rather than repeats."
+          }
+        ]
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444440104",
+        "name": "Conventions & Clarity",
+        "description": "Writes clear, grammatical prose in an appropriate academic tone with correct sentence boundaries.",
+        "max_points": 4,
+        "level_descriptors": [
+          {
+            "label": "No evidence",
+            "level": 0,
+            "points": 0,
+            "descriptor": "Pervasive errors make the response difficult to read; sentence boundaries are unclear."
+          },
+          {
+            "label": "Emerging",
+            "level": 1,
+            "points": 1,
+            "descriptor": "Frequent errors in grammar, punctuation, or spelling distract the reader, and sentences are often unclear."
+          },
+          {
+            "label": "Developing",
+            "level": 2,
+            "points": 2,
+            "descriptor": "Meaning is clear, but run-ons, fragments, or repeated errors interrupt the flow."
+          },
+          {
+            "label": "Proficient",
+            "level": 3,
+            "points": 3,
+            "descriptor": "Generally clear and correct prose with minor errors that do not interfere with meaning and an appropriate academic tone."
+          },
+          {
+            "label": "Exemplary",
+            "level": 4,
+            "points": 4,
+            "descriptor": "Polished, precise prose with varied sentence structure, few or no errors, and a consistently academic tone."
+          }
+        ]
+      }
+    ]
+  },
+  "a2": {
+    "assignment_id": "22222222-2222-4222-8222-222222222222",
+    "title": "Letter to the City Council: Local Climate Action",
+    "min_words": 250,
+    "criteria": [
+      {
+        "id": "44444444-4444-4444-8444-444444440201",
+        "name": "Claim & Audience",
+        "description": "Makes a specific, locally relevant proposal addressed to the city council.",
+        "max_points": 4,
+        "level_descriptors": [
+          {
+            "label": "No evidence",
+            "level": 0,
+            "points": 0,
+            "descriptor": "No clear proposal or audience awareness; the letter does not address the city council."
+          },
+          {
+            "label": "Emerging",
+            "level": 1,
+            "points": 1,
+            "descriptor": "A vague proposal is stated, with little awareness that the audience is the city council."
+          },
+          {
+            "label": "Developing",
+            "level": 2,
+            "points": 2,
+            "descriptor": "A developing proposal is understandable, but it is broad and only occasionally addresses the council priorities."
+          },
+          {
+            "label": "Proficient",
+            "level": 3,
+            "points": 3,
+            "descriptor": "A clear, specific proposal is addressed to the city council and explains why the issue matters locally."
+          },
+          {
+            "label": "Exemplary",
+            "level": 4,
+            "points": 4,
+            "descriptor": "A compelling, precisely scoped proposal speaks directly to the city council, anticipates its priorities, and makes a persuasive local case."
+          }
+        ]
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444440202",
+        "name": "Use of Evidence",
+        "description": "Supports the proposal with relevant local evidence, figures, examples, or realistic costs.",
+        "max_points": 4,
+        "level_descriptors": [
+          {
+            "label": "No evidence",
+            "level": 0,
+            "points": 0,
+            "descriptor": "No local evidence, data, or concrete examples are included."
+          },
+          {
+            "label": "Emerging",
+            "level": 1,
+            "points": 1,
+            "descriptor": "Minimal evidence: a single vague reference with no local detail or explanation."
+          },
+          {
+            "label": "Developing",
+            "level": 2,
+            "points": 2,
+            "descriptor": "Some evidence is included, such as one local example or number, but it is not explained or connected to the proposal."
+          },
+          {
+            "label": "Proficient",
+            "level": 3,
+            "points": 3,
+            "descriptor": "Relevant local evidence, including figures, examples, or costs, supports the proposal and is explained."
+          },
+          {
+            "label": "Exemplary",
+            "level": 4,
+            "points": 4,
+            "descriptor": "Credible local data and concrete examples are integrated, compared, and used to justify feasibility and impact."
+          }
+        ]
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444440203",
+        "name": "Counterargument",
+        "description": "Acknowledges a likely objection and responds to it with reasoning or evidence.",
+        "max_points": 4,
+        "level_descriptors": [
+          {
+            "label": "No evidence",
+            "level": 0,
+            "points": 0,
+            "descriptor": "No acknowledgment of other viewpoints."
+          },
+          {
+            "label": "Emerging",
+            "level": 1,
+            "points": 1,
+            "descriptor": "An opposing view is mentioned only in passing, without response."
+          },
+          {
+            "label": "Developing",
+            "level": 2,
+            "points": 2,
+            "descriptor": "A counterargument is identified, but the rebuttal is weak, generic, or unsupported."
+          },
+          {
+            "label": "Proficient",
+            "level": 3,
+            "points": 3,
+            "descriptor": "The letter acknowledges a plausible objection and responds with relevant reasoning or evidence."
+          },
+          {
+            "label": "Exemplary",
+            "level": 4,
+            "points": 4,
+            "descriptor": "The letter engages the strongest objection fairly, concedes what is valid, and rebuts it with specific evidence and a practical alternative."
+          }
+        ]
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444440204",
+        "name": "Language & Conventions",
+        "description": "Uses a formal register appropriate to public officials, with clear and correct prose.",
+        "max_points": 4,
+        "level_descriptors": [
+          {
+            "label": "No evidence",
+            "level": 0,
+            "points": 0,
+            "descriptor": "Errors and unclear sentences make the letter hard to follow; the tone is inappropriate for a public official."
+          },
+          {
+            "label": "Emerging",
+            "level": 1,
+            "points": 1,
+            "descriptor": "Frequent errors and an inconsistent tone distract from the proposal."
+          },
+          {
+            "label": "Developing",
+            "level": 2,
+            "points": 2,
+            "descriptor": "Meaning is generally clear, but errors and informal phrasing weaken the formal register."
+          },
+          {
+            "label": "Proficient",
+            "level": 3,
+            "points": 3,
+            "descriptor": "Clear, mostly correct prose with a formal tone suitable for the city council and only minor errors."
+          },
+          {
+            "label": "Exemplary",
+            "level": 4,
+            "points": 4,
+            "descriptor": "Polished, persuasive prose with a confident formal register, varied sentences, and virtually no errors."
+          }
+        ]
+      }
+    ]
+  }
+}
