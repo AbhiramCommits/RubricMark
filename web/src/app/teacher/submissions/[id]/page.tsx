@@ -12,10 +12,13 @@ export const dynamic = "force-dynamic";
 
 export default async function TeacherReviewPage({
   params,
+  searchParams,
 }: {
   params: Promise<{ id: string }>;
+  searchParams: Promise<{ saved?: string; released?: string }>;
 }) {
   const { id } = await params;
+  const query = await searchParams;
   const data = await getReviewData(id);
   if (!data) notFound();
 
@@ -27,6 +30,10 @@ export default async function TeacherReviewPage({
     spans: criterion.citedSpans,
   }));
   const total = effectiveTotal(criteria);
+  const maxTotal = criteria.reduce(
+    (sum, criterion) => sum + criterion.maxPoints,
+    0,
+  );
 
   return (
     <div className="space-y-6">
@@ -76,6 +83,24 @@ export default async function TeacherReviewPage({
           )}
         </div>
       </header>
+
+      {query.saved ? (
+        <p
+          role="status"
+          className="rounded-md border border-accent/30 bg-accent-soft px-4 py-2 text-sm font-medium text-accent"
+        >
+          Overrides saved. Effective total is now {formatPoints(total)} /{" "}
+          {formatPoints(maxTotal)}.
+        </p>
+      ) : null}
+      {query.released ? (
+        <p
+          role="status"
+          className="rounded-md border border-accent/30 bg-accent-soft px-4 py-2 text-sm font-medium text-accent"
+        >
+          Feedback released to the student.
+        </p>
+      ) : null}
 
       {!grade ? (
         <section className="space-y-4">

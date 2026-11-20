@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { requireRole, requireStudentId } from "@/lib/auth";
+import { EmptyState } from "@/components/empty-state";
+import { requireRole } from "@/lib/auth";
 import { getAssignment } from "@/lib/db/repos/assignments";
 import { getStudent } from "@/lib/db/repos/students";
 import { getSubmission } from "@/lib/db/repos/submissions";
@@ -16,10 +17,17 @@ export default async function SubmitPage({
 }) {
   const { id } = await params;
   const session = await requireRole("student");
-  const studentId = requireStudentId(session);
+  if (!session.studentId) {
+    return (
+      <EmptyState
+        title="No student selected"
+        description="Seed the demo roster and choose a student before submitting work."
+      />
+    );
+  }
 
   const assignment = await getAssignment(id);
-  const student = await getStudent(studentId);
+  const student = await getStudent(session.studentId);
   if (!assignment || !student || assignment.course_id !== student.course_id) {
     notFound();
   }

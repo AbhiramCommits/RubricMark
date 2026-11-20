@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { EmptyState } from "@/components/empty-state";
 import { HighlightedSubmission } from "@/components/highlighted-submission";
 import { StatusBadge } from "@/components/status-badge";
-import { requireRole, requireStudentId } from "@/lib/auth";
+import { requireRole } from "@/lib/auth";
 import { getAssignment } from "@/lib/db/repos/assignments";
 import { getReleasedFeedback } from "@/lib/db/repos/grades";
 import { getStudent } from "@/lib/db/repos/students";
@@ -20,10 +20,19 @@ export default async function FeedbackPage({
 }) {
   const { id } = await params;
   const session = await requireRole("student");
-  const studentId = requireStudentId(session);
+  if (!session.studentId) {
+    return (
+      <div className="space-y-6">
+        <EmptyState
+          title="No student selected"
+          description="Seed the demo roster and choose a student to see feedback."
+        />
+      </div>
+    );
+  }
 
   const assignment = await getAssignment(id);
-  const student = await getStudent(studentId);
+  const student = await getStudent(session.studentId);
   if (!assignment || !student || assignment.course_id !== student.course_id) {
     notFound();
   }

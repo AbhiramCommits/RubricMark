@@ -7,7 +7,7 @@ import { messageFromError } from "@/lib/errors";
 import { overrideBatchSchema, releaseSchema } from "@/lib/validation";
 
 export type ReviewActionResult =
-  | { ok: true; message: string }
+  | { ok: true; message: string; submissionId: string; saved: number }
   | { ok: false; error: string };
 
 export async function saveOverridesAction(
@@ -31,12 +31,15 @@ export async function saveOverridesAction(
 
     revalidatePath("/teacher", "layout");
     revalidatePath("/student", "layout");
+
     return {
       ok: true,
       message:
         result.saved === 0
           ? "No changes to save."
           : `Saved ${result.saved} override${result.saved === 1 ? "" : "s"}. Effective total is now ${result.totalPoints}.`,
+      submissionId: result.submissionId,
+      saved: result.saved,
     };
   } catch (error) {
     return { ok: false, error: messageFromError(error) };
@@ -60,11 +63,14 @@ export async function releaseGradeAction(
 
     revalidatePath("/teacher", "layout");
     revalidatePath("/student", "layout");
+
     return {
       ok: true,
       message: result.alreadyReleased
         ? "Feedback was already released."
         : "Feedback released to the student.",
+      submissionId: result.submissionId,
+      saved: 1,
     };
   } catch (error) {
     return { ok: false, error: messageFromError(error) };

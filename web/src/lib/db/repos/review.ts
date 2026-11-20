@@ -107,6 +107,7 @@ type ScoreOwnershipRow = {
 export type SaveOverridesResult = {
   saved: number;
   totalPoints: number;
+  submissionId: string;
 };
 
 export async function saveOverrides(input: {
@@ -119,10 +120,17 @@ export async function saveOverrides(input: {
   actor: string;
 }): Promise<SaveOverridesResult> {
   return withTransaction(async (client) => {
+    const gradeRow = await client.query<{ submission_id: string }>(
+      "select submission_id from grades where id = $1",
+      [input.gradeId],
+    );
+    const submissionId = gradeRow.rows[0]?.submission_id;
+    if (!submissionId) throw new ValidationError("Grade not found.");
+
     const scoreIds = input.overrides.map((item) => item.criterionScoreId);
     if (scoreIds.length === 0) {
       const total = await recomputeTotal(client, input.gradeId);
-      return { saved: 0, totalPoints: total };
+      return { saved: 0, totalPoints: total, submissionId };
     }
 
     const rows = await client.query<ScoreOwnershipRow>(
@@ -224,7 +232,7 @@ export async function saveOverrides(input: {
     }
 
     const totalPoints = await recomputeTotal(client, input.gradeId);
-    return { saved, totalPoints };
+    return { saved, totalPoints, submissionId };
   });
 }
 
@@ -256,6 +264,7 @@ async function recomputeTotal(
 export type ReleaseResult = {
   releasedAt: Date;
   alreadyReleased: boolean;
+  submissionId: string;
 };
 
 export async function releaseGrade(input: {
@@ -290,7 +299,11 @@ export async function releaseGrade(input: {
       throw new ValidationError("This grade has no criterion scores.");
     }
     if (grade.released_at) {
-      return { releasedAt: grade.released_at, alreadyReleased: true };
+      return {
+        releasedAt: grade.released_at,
+        alreadyReleased: true,
+        submissionId: grade.submission_id,
+      };
     }
 
     const updated = await client.query<{ released_at: Date }>(
@@ -313,6 +326,10 @@ export async function releaseGrade(input: {
       },
     });
 
-    return { releasedAt, alreadyReleased: false };
+    return {
+      releasedAt,
+      alreadyReleased: false,
+      submissionId: grade.submission_id,
+    };
   });
 }

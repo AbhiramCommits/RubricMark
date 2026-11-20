@@ -87,11 +87,13 @@ test("teacher authors a rubric, student submits, worker grades, teacher override
     "Teacher override: the last criterion deserves a different score.",
   );
   await page.getByRole("button", { name: "Save overrides" }).click();
-  await expect(page.getByRole("status")).toContainText("Saved 1 override");
+  await expect(page).toHaveURL(/saved=overrides/);
+  await expect(page.getByRole("status")).toContainText("Overrides saved");
   await expect(page.getByText("Override:").first()).toBeVisible();
 
   // Release feedback.
   await page.getByRole("button", { name: "Release feedback to student" }).click();
+  await expect(page).toHaveURL(/released=1/);
   await expect(page.getByRole("status")).toContainText(
     "Feedback released to the student",
   );

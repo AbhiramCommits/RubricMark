@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { EmptyState } from "@/components/empty-state";
 import { StatusBadge } from "@/components/status-badge";
-import { requireStudentId, requireRole } from "@/lib/auth";
+import { requireRole } from "@/lib/auth";
 import { getCourseById } from "@/lib/db/repos/assignments";
 import { getStudent } from "@/lib/db/repos/students";
 import { listStudentAssignments } from "@/lib/db/repos/submissions";
@@ -11,9 +11,16 @@ export const dynamic = "force-dynamic";
 
 export default async function StudentAssignmentsPage() {
   const session = await requireRole("student");
-  const studentId = requireStudentId(session);
+  if (!session.studentId) {
+    return (
+      <EmptyState
+        title="No student selected"
+        description="The database has no student profile for this session. Seed the demo roster and pick a student from the switcher above."
+      />
+    );
+  }
 
-  const student = await getStudent(studentId);
+  const student = await getStudent(session.studentId);
   if (!student) {
     return (
       <EmptyState

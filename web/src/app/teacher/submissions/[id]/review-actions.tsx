@@ -1,6 +1,5 @@
 "use client";
 
-import { useRouter } from "next/navigation";
 import { useState, useTransition } from "react";
 import { releaseGradeAction, saveOverridesAction } from "./actions";
 
@@ -27,7 +26,6 @@ export function ReviewActions({
   criteria: ReviewCriterion[];
   released: boolean;
 }) {
-  const router = useRouter();
   const [drafts, setDrafts] = useState<Record<string, Draft>>(() =>
     Object.fromEntries(
       criteria.map((criterion) => [
@@ -77,9 +75,16 @@ export function ReviewActions({
 
     startTransition(async () => {
       const result = await saveOverridesAction({ gradeId, overrides });
+      if (result.ok && result.saved > 0) {
+        // Full navigation guarantees the audit trail is rendered from the
+        // committed database state rather than a cached client tree.
+        window.location.assign(
+          `/teacher/submissions/${result.submissionId}?saved=overrides`,
+        );
+        return;
+      }
       if (result.ok) {
         setMessage({ tone: "ok", text: result.message });
-        router.refresh();
       } else {
         setMessage({ tone: "error", text: result.error });
       }
@@ -91,11 +96,12 @@ export function ReviewActions({
     startRelease(async () => {
       const result = await releaseGradeAction({ gradeId });
       if (result.ok) {
-        setMessage({ tone: "ok", text: result.message });
-        router.refresh();
-      } else {
-        setMessage({ tone: "error", text: result.error });
+        window.location.assign(
+          `/teacher/submissions/${result.submissionId}?released=1`,
+        );
+        return;
       }
+      setMessage({ tone: "error", text: result.error });
     });
   }
 
