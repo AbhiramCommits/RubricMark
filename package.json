@@ -1,0 +1,28 @@
+{
+  "name": "rubricmark",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rubric-driven AI assignment grading with cited evidence, teacher overrides, and an eval gate.",
+  "workspaces": [
+    "web"
+  ],
+  "scripts": {
+    "dev": "npm --workspace web run dev",
+    "build": "npm --workspace web run build",
+    "start": "npm --workspace web run start",
+    "db:up": "docker compose up -d --wait db",
+    "db:down": "docker compose down",
+    "db:migrate": "node db/migrate.mjs",
+    "db:seed": "node db/seed.mjs",
+    "db:reset": "node db/reset.mjs",
+    "grader:dev": "cd grader && .venv/bin/uvicorn app.main:app --reload --port 8000",
+    "test": "npm --workspace web run test",
+    "test:e2e": "npm --workspace web run test:e2e",
+    "eval": "cd grader && .venv/bin/python -m evals.run_eval",
+    "typecheck": "npm --workspace web run typecheck"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "pg": "^8.16.3"
+  }
+}
