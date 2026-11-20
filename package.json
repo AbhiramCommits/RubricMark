@@ -16,6 +16,8 @@
     "db:seed": "node db/seed.mjs",
     "db:reset": "node db/reset.mjs",
     "grader:dev": "cd grader && .venv/bin/uvicorn app.main:app --reload --port 8000",
+    "worker": "node web/scripts/worker.mjs",
+    "grade:batch": "node web/scripts/grade-batch.mjs",
     "test": "npm --workspace web run test",
     "test:e2e": "npm --workspace web run test:e2e",
     "eval": "cd grader && .venv/bin/python -m evals.run_eval",

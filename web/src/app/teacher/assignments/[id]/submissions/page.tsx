@@ -5,6 +5,7 @@ import { StatusBadge } from "@/components/status-badge";
 import { getAssignment } from "@/lib/db/repos/assignments";
 import { listRoster } from "@/lib/db/repos/submissions";
 import { formatDate, formatPoints } from "@/lib/format";
+import { StartRunButton } from "./start-run-button";
 
 export const dynamic = "force-dynamic";
 
@@ -44,7 +45,8 @@ export default async function RosterPage({
             {graded} graded
           </p>
         </div>
-        <div className="flex gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <StartRunButton assignmentId={assignment.id} disabled={roster.length === 0} />
           <Link
             href={`/teacher/assignments/${assignment.id}/rubric`}
             className="rounded-md border border-line bg-surface px-3 py-2 text-sm font-semibold"
@@ -91,11 +93,15 @@ export default async function RosterPage({
                     )}
                   </td>
                   <td className="px-4 py-3">
-                    {row.grade_id ? (
-                      <span className="font-medium">
+                    {row.grade_id && row.submission_id ? (
+                      <Link
+                        href={`/teacher/submissions/${row.submission_id}`}
+                        className="font-medium text-accent underline-offset-2 hover:underline"
+                      >
                         {formatPoints(Number(row.total_points ?? 0))} /{" "}
                         {formatPoints(Number(row.max_points ?? 0))}
-                      </span>
+                        <span className="ml-2 text-xs font-normal">Review</span>
+                      </Link>
                     ) : row.submission_id ? (
                       <span className="text-muted">Not graded</span>
                     ) : (
