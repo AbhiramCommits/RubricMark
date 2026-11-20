@@ -1,5 +1,13 @@
-import 'dotenv/config';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { config as loadEnv } from 'dotenv';
 import pg from 'pg';
+
+// Load the repository-root .env regardless of the caller's working directory.
+loadEnv({
+  path: path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../.env'),
+});
+loadEnv();
 
 export const DEFAULT_DATABASE_URL =
   'postgres://postgres:postgres@localhost:5433/rubricmark';

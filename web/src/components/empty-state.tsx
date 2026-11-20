@@ -45,12 +45,12 @@ export function ForbiddenPanel({
           The current dev role is <strong>{currentRole}</strong>. Use the role
           switcher in the header to continue.
         </p>
-        <Link
+        <a
           href={`/api/dev/session?role=${requiredRole}&next=/${requiredRole}`}
           className="mt-4 inline-block rounded-md bg-accent px-3 py-2 text-sm font-semibold text-white"
         >
           Switch to {requiredRole}
-        </Link>
+        </a>
       </div>
     </main>
   );

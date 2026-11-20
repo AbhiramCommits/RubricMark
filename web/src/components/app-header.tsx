@@ -18,22 +18,24 @@ export async function AppHeader() {
             </span>
           </Link>
           <nav className="flex items-center gap-1 text-sm">
-            <Link
+            {/* Full-page navigation: Next prefetches would hit the role guard
+                for the other role and receive a 403. */}
+            <a
               href="/teacher"
               className={`rounded px-2 py-1 ${
                 isTeacher ? "bg-accent-soft text-accent" : "text-muted hover:text-ink"
               }`}
             >
               Teacher
-            </Link>
-            <Link
+            </a>
+            <a
               href="/student"
               className={`rounded px-2 py-1 ${
                 !isTeacher ? "bg-accent-soft text-accent" : "text-muted hover:text-ink"
               }`}
             >
               Student
-            </Link>
+            </a>
           </nav>
         </div>
 
@@ -48,14 +50,14 @@ export async function AppHeader() {
           >
             {session.role}
           </span>
-          <Link
+          <a
             href={`/api/dev/session?role=${isTeacher ? "student" : "teacher"}&next=/${
               isTeacher ? "student" : "teacher"
             }`}
             className="rounded border border-line bg-surface px-2 py-1 font-medium text-ink hover:border-accent/40"
           >
             Switch to {isTeacher ? "student" : "teacher"}
-          </Link>
+          </a>
         </div>
       </div>
     </header>
