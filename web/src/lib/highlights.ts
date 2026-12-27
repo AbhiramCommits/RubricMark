@@ -22,6 +22,15 @@ export type HighlightSegment = {
   marks: TonalMark[];
 };
 
+/** The occurrence of `quote` closest to `near`, or -1. */
+function nearestIndex(text: string, quote: string, near: number): number {
+  let best = -1;
+  for (let at = text.indexOf(quote); at >= 0; at = text.indexOf(quote, at + 1)) {
+    if (best < 0 || Math.abs(at - near) < Math.abs(best - near)) best = at;
+  }
+  return best;
+}
+
 type NormalizedSpan = {
   start: number;
   end: number;
@@ -52,8 +61,10 @@ function normalizeSpans(
         end > start &&
         end <= text.length;
 
-      if (!hasValidRange && span.quote && span.quote.length > 0) {
-        const found = text.indexOf(span.quote);
+      // The grader counts characters and JavaScript counts UTF-16 units, so an
+      // emoji before the quote shifts the offsets.
+      if (span.quote && (!hasValidRange || text.slice(start, end) !== span.quote)) {
+        const found = nearestIndex(text, span.quote, start);
         if (found >= 0) {
           start = found;
           end = found + span.quote.length;

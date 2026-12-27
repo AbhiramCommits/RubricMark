@@ -7,9 +7,8 @@ runs without Postgres.
 
 ## How the labels were produced
 
-These labels are **synthetic**. They were authored for this repository by the
-build author, criterion by criterion, by reading each submission against the
-rubric's five level descriptors. They are not real student work and not real
+These labels are **synthetic**. They were made for this repository, criterion by
+criterion, from the rubric's five level descriptors. No teacher checked them. They are not real student work and not real
 teacher grades. No claim in the README treats them as human field data.
 
 The authoring policy was:
@@ -82,8 +81,7 @@ without recording which is which.
 
 - 44 submissions is enough to catch regressions, not enough to estimate a
   production error rate.
-- The labels were written by one person, so they do not measure inter-rater
-  agreement.
+- There is one label per score, so they do not measure inter-rater agreement.
 - The mock tier is derived from the labels and therefore cannot measure model
   quality; it only validates the replay path.
-- The live Claude tier is reported only when `ANTHROPIC_API_KEY` is present.
+- The live tier is computed from the saved answers in `../reports/live.json`.

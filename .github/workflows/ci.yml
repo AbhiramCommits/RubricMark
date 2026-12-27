@@ -10,8 +10,7 @@ env:
   GRADER_URL: http://127.0.0.1:8100
   GRADER_TIER: fallback
   PROMPT_VERSION: v1
-  # CI must pass without any model key. The live Claude tier is intentionally
-  # not part of the gate.
+  # CI needs no model key. The live tier is computed from saved answers.
   ANTHROPIC_API_KEY: ""
 
 jobs:
