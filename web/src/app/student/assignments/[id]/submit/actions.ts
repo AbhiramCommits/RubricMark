@@ -1,7 +1,6 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
-import { redirect } from "next/navigation";
 import { requireRole, requireStudentId } from "@/lib/auth";
 import { getAssignment } from "@/lib/db/repos/assignments";
 import { getStudent } from "@/lib/db/repos/students";
@@ -15,6 +14,8 @@ import { submissionInputSchema } from "@/lib/validation";
 
 export type SubmitState = {
   error: string | null;
+  /** Where to go once the work is saved. */
+  next?: string;
 };
 
 export async function submitWorkAction(
@@ -68,5 +69,5 @@ export async function submitWorkAction(
     return { error: messageFromError(error) };
   }
 
-  redirect(`/student/assignments/${assignmentId}/feedback?submitted=1`);
+  return { error: null, next: `/student/assignments/${assignmentId}/feedback?submitted=1` };
 }

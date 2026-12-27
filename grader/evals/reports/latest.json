@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T03:21:39+00:00",
+  "generated_at": "2026-12-27T19:00:02+00:00",
   "dataset": {
     "submissions": 44,
     "criteria": 8,
@@ -14,7 +14,6 @@
       "adversarial": 2
     }
   },
-  "live_api_measured": false,
   "tiers": {
     "fallback": {
       "tier": "fallback",
@@ -111,7 +110,7 @@
       },
       "pipeline": {
         "runs": 44,
-        "p50_latency_ms": 1,
+        "p50_latency_ms": 0,
         "p95_latency_ms": 1,
         "parse_failure_rate": 0.0,
         "invalid_span_rate": 0.0,
@@ -227,13 +226,116 @@
       }
     },
     "llm": {
-      "skipped": true,
-      "reason": "ANTHROPIC_API_KEY is not set; live Claude tier not measured."
+      "tier": "llm",
+      "description": "Live deepseek-flash, 3 runs, measured 2026-12-27.",
+      "synthetic": false,
+      "overall": {
+        "n": 528,
+        "exact_agreement": 0.5985,
+        "adjacent_agreement": 0.9773,
+        "mae": 0.4261,
+        "qwk": 0.8616
+      },
+      "per_criterion": {
+        "44444444-4444-4444-8444-444444440101": {
+          "name": "Thesis & Position",
+          "assignment": "a1",
+          "max_points": 4,
+          "n": 66,
+          "exact_agreement": 0.7273,
+          "adjacent_agreement": 1.0,
+          "mae": 0.2727,
+          "qwk": 0.9198
+        },
+        "44444444-4444-4444-8444-444444440102": {
+          "name": "Evidence & Support",
+          "assignment": "a1",
+          "max_points": 4,
+          "n": 66,
+          "exact_agreement": 0.7727,
+          "adjacent_agreement": 1.0,
+          "mae": 0.2273,
+          "qwk": 0.9388
+        },
+        "44444444-4444-4444-8444-444444440103": {
+          "name": "Organization & Coherence",
+          "assignment": "a1",
+          "max_points": 4,
+          "n": 66,
+          "exact_agreement": 0.5909,
+          "adjacent_agreement": 1.0,
+          "mae": 0.4091,
+          "qwk": 0.8803
+        },
+        "44444444-4444-4444-8444-444444440104": {
+          "name": "Conventions & Clarity",
+          "assignment": "a1",
+          "max_points": 4,
+          "n": 66,
+          "exact_agreement": 0.2879,
+          "adjacent_agreement": 0.9545,
+          "mae": 0.7727,
+          "qwk": 0.6878
+        },
+        "44444444-4444-4444-8444-444444440201": {
+          "name": "Claim & Audience",
+          "assignment": "a2",
+          "max_points": 4,
+          "n": 66,
+          "exact_agreement": 0.697,
+          "adjacent_agreement": 0.9545,
+          "mae": 0.3485,
+          "qwk": 0.8622
+        },
+        "44444444-4444-4444-8444-444444440202": {
+          "name": "Use of Evidence",
+          "assignment": "a2",
+          "max_points": 4,
+          "n": 66,
+          "exact_agreement": 0.6667,
+          "adjacent_agreement": 0.9545,
+          "mae": 0.3788,
+          "qwk": 0.8912
+        },
+        "44444444-4444-4444-8444-444444440203": {
+          "name": "Counterargument",
+          "assignment": "a2",
+          "max_points": 4,
+          "n": 66,
+          "exact_agreement": 0.697,
+          "adjacent_agreement": 1.0,
+          "mae": 0.303,
+          "qwk": 0.9211
+        },
+        "44444444-4444-4444-8444-444444440204": {
+          "name": "Language & Conventions",
+          "assignment": "a2",
+          "max_points": 4,
+          "n": 66,
+          "exact_agreement": 0.3485,
+          "adjacent_agreement": 0.9545,
+          "mae": 0.697,
+          "qwk": 0.6978
+        }
+      },
+      "pipeline": {
+        "runs": 132,
+        "p50_latency_ms": 2538,
+        "p95_latency_ms": 3128,
+        "parse_failure_rate": 0.0,
+        "invalid_span_rate": 0.0027,
+        "fallback_rate": 0.0,
+        "errors": 0,
+        "total_invalid_spans": 3,
+        "total_valid_spans": 1129
+      },
+      "cost_usd_per_1000_submissions": 0.47,
+      "scores_that_changed_between_runs": 18
     }
   },
   "thresholds": {
     "tier": "fallback",
-    "note": "Floors for adjacent agreement and QWK; ceilings for MAE. Values were set below the measured baseline from the build's labeled set, leaving roughly 4-6 points of adjacent-agreement headroom and 0.05-0.15 MAE headroom.",
+    "note": "Floors for adjacent agreement and QWK; ceilings for MAE. Values were set below the measured baseline from the labeled set, leaving roughly 4-6 points of adjacent-agreement headroom and 0.05-0.15 MAE headroom.",
     "overall": {
       "min_adjacent": 0.82,
       "max_mae": 0.9,

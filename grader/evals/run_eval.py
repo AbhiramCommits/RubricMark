@@ -13,7 +13,9 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import statistics
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
@@ -31,13 +33,17 @@ EVAL_DIR = Path(__file__).resolve().parent
 DATA_DIR = EVAL_DIR / "data"
 REPORT_DIR = EVAL_DIR / "reports"
 DEFAULT_THRESHOLDS = EVAL_DIR / "thresholds.json"
+LIVE_RESULTS = REPORT_DIR / "live.json"
 DEFAULT_FIXTURES = EVAL_DIR / "fixtures" / "replay.json"
 
 TIER_DESCRIPTIONS = {
     "fallback": "Deterministic rubric-only scorer; no model call.",
     "mock": "Synthetic replay fixtures; NOT live API output.",
-    "llm": "Live Claude API through the Anthropic SDK.",
+    "llm": "Live model.",
 }
+
+# US dollars per million tokens for deepseek-flash, off-peak on 2026-12-27.
+PRICE = {"input": 0.15, "cached": 0.003, "output": 0.60}
 
 
 @dataclass
@@ -143,10 +149,7 @@ def run_tier(
         )
         note = None
     elif tier == "llm":
-        if not os.environ.get("ANTHROPIC_API_KEY"):
-            return [], [], "ANTHROPIC_API_KEY is not set; live Claude tier not measured."
-        grader = Grader(llm_client=ClaudeGraderClient(), default_tier="llm")
-        note = None
+        raise ValueError("Use --live to call the model")
     else:
         raise ValueError(f"Unknown tier {tier}")
 
@@ -212,6 +215,94 @@ def run_tier(
         )
 
     return observations, pipeline, note
+
+
+def run_live(rubrics: dict[str, Any], rows: list[dict[str, Any]], repeats: int) -> None:
+    """Grade every submission with the real model and save all answers to live.json."""
+
+    def grade(job: tuple[int, dict[str, Any]]) -> dict[str, Any]:
+        repeat, row = job
+        usage: list[Any] = []
+        client = ClaudeGraderClient(on_usage=usage.append)
+        assignment = rubrics[row["assignment"]]
+        request = GradeRequest(
+            submission_id=row["submission_id"],
+            submission_text=row["text"],
+            rubric=[RubricCriterion(**item) for item in assignment["criteria"]],
+            tier="llm",
+            min_words=assignment["min_words"],
+            assignment_title=assignment["title"],
+        )
+        result: dict[str, Any] = {"repeat": repeat, "submission_id": row["submission_id"]}
+        try:
+            answer = Grader(llm_client=client, default_tier="llm").grade(request)
+            result["response"] = answer.model_dump(exclude={"submission_id"})
+        except Exception as exc:  # a failed submission is a result too
+            result["error"] = f"{type(exc).__name__}: {exc}"
+        result["calls"] = len(usage)
+        result["cost_usd"] = round(
+            sum(
+                item.input_tokens * PRICE["input"]
+                + (item.cache_read_input_tokens or 0) * PRICE["cached"]
+                + item.output_tokens * PRICE["output"]
+                for item in usage
+            )
+            / 1e6,
+            7,
+        )
+        return result
+
+    jobs = [(repeat, row) for repeat in range(repeats) for row in rows]
+    with ThreadPoolExecutor(24) as pool:
+        results = list(pool.map(grade, jobs))
+    saved = {
+        "model": ClaudeGraderClient().model,
+        "measured_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "repeats": repeats,
+        "results": results,
+    }
+    LIVE_RESULTS.write_text(json.dumps(saved, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def saved_live_report(rubrics: dict[str, Any], rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """The report for the live tier, computed from the answers saved in live.json."""
+    saved = json.loads(LIVE_RESULTS.read_text(encoding="utf-8"))
+    by_id = {row["submission_id"]: row for row in rows}
+    observations: list[Observation] = []
+    pipeline: list[SubmissionRun] = []
+    seen: dict[tuple[str, str], set[int]] = {}
+    results = [item for item in saved["results"] if item["submission_id"] in by_id]
+    for item in results:
+        row = by_id[item["submission_id"]]
+        answer = item.get("response")
+        if answer is None:
+            pipeline.append(SubmissionRun(row["submission_id"], 0, "error", 0, 0, 0, item["error"]))
+            continue
+        scores = {score["criterion_id"]: score for score in answer["criteria"]}
+        for index, criterion in enumerate(rubrics[row["assignment"]]["criteria"]):
+            predicted = int(round(scores[criterion["id"]]["points"]))
+            seen.setdefault((row["submission_id"], criterion["id"]), set()).add(predicted)
+            observations.append(
+                Observation(
+                    row["submission_id"], criterion["id"], criterion["name"], row["assignment"],
+                    int(row["human"][index]), predicted, int(round(criterion["max_points"])),
+                )
+            )
+        pipeline.append(
+            SubmissionRun(
+                row["submission_id"], answer["latency_ms"], "llm", int(item["calls"] > 1),
+                answer["invalid_spans"], sum(len(s["cited_spans"]) for s in answer["criteria"]),
+            )
+        )
+    report = build_tier_report("llm", rubrics, observations, pipeline)
+    report["description"] = (
+        f"Live {saved['model']}, {saved['repeats']} runs, measured {saved['measured_at'][:10]}."
+    )
+    report["cost_usd_per_1000_submissions"] = round(
+        1000 * statistics.mean(item["cost_usd"] for item in results), 3
+    )
+    report["scores_that_changed_between_runs"] = sum(len(values) > 1 for values in seen.values())
+    return report
 
 
 def pipeline_stats(pipeline: list[SubmissionRun]) -> dict[str, Any]:
@@ -329,18 +420,15 @@ def markdown(report: dict[str, Any]) -> str:
         f"{report['dataset']['criteria']} criteria · "
         f"{report['dataset']['assignments']} assignments."
     )
-    if report["live_api_measured"]:
-        lines.append("")
-        lines.append("The live Claude tier WAS measured in this run.")
-    else:
-        lines.append("")
-        lines.append(
-            "The live Claude tier was **not measured** (no ANTHROPIC_API_KEY in the environment)."
-        )
+    lines.append("")
+    lines.append(
+        "The live tier comes from the answers saved in `live.json`. "
+        "`--live` calls the model again."
+    )
     lines.append("")
     lines.append("## Overall")
     lines.append("")
-    lines.append("| Tier | n | Exact | Adjacent ±1 | MAE | QWK | Note |")
+    lines.append("| Tier | n | Exact | Adjacent ±1 | MAE | QWK | Source |")
     lines.append("| --- | ---: | ---: | ---: | ---: | ---: | --- |")
     for tier, data in report["tiers"].items():
         if data.get("skipped"):
@@ -443,6 +531,8 @@ def main() -> int:
         help="Comma-separated tiers to run (fallback,mock,llm)",
     )
     parser.add_argument("--check", action="store_true", help="Enforce thresholds")
+    parser.add_argument("--live", action="store_true", help="Call the model, which costs money")
+    parser.add_argument("--repeats", type=int, default=3, help="Runs per submission with --live")
     parser.add_argument("--check-tier", default="fallback")
     parser.add_argument("--limit", type=int, default=None)
     parser.add_argument("--thresholds", default=str(DEFAULT_THRESHOLDS))
@@ -451,6 +541,8 @@ def main() -> int:
     args = parser.parse_args()
 
     rubrics, rows = load_dataset(args.limit)
+    if args.live:
+        run_live(rubrics, rows, args.repeats)
     tier_names = [tier.strip() for tier in args.tiers.split(",") if tier.strip()]
     requested = list(dict.fromkeys(["fallback", *tier_names]))
 
@@ -465,19 +557,19 @@ def main() -> int:
                 for tag in ("strong", "mid", "weak", "off_topic", "too_short", "empty", "adversarial")
             },
         },
-        "live_api_measured": False,
         "tiers": {},
     }
 
     for tier in requested:
+        if tier == "llm":
+            report["tiers"][tier] = saved_live_report(rubrics, rows)
+            continue
         observations, pipeline, note = run_tier(
             tier, rubrics, rows, Path(args.fixtures)
         )
         if note:
             report["tiers"][tier] = {"skipped": True, "reason": note}
             continue
-        if tier == "llm":
-            report["live_api_measured"] = True
         report["tiers"][tier] = build_tier_report(
             tier, rubrics, observations, pipeline
         )

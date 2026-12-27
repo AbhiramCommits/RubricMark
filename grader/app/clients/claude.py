@@ -1,4 +1,7 @@
-"""Claude client using the official Anthropic Python SDK."""
+"""Live model client, through the official Anthropic Python SDK.
+
+Set ANTHROPIC_BASE_URL to use another service with the same API, such as DeepSeek.
+"""
 
 from __future__ import annotations
 
@@ -122,7 +125,13 @@ class ClaudeGraderClient:
         client: Any | None = None,
         sleep: Callable[[float], None] = time.sleep,
         random_fn: Callable[[], float] = random.random,
+        on_usage: Callable[[Any], None] | None = None,
     ) -> None:
+        self._on_usage = on_usage
+        # DeepSeek thinks by default, which this task does not need.
+        self._options: dict[str, Any] = (
+            {"thinking": {"type": "disabled"}} if os.environ.get("ANTHROPIC_BASE_URL") else {}
+        )
         self.api_key = api_key if api_key is not None else os.environ.get("ANTHROPIC_API_KEY")
         self.model = model or os.environ.get("GRADER_MODEL", DEFAULT_MODEL)
         self.model_version = self.model
@@ -167,7 +176,10 @@ class ClaudeGraderClient:
                     system=SYSTEM_PROMPT,
                     messages=[{"role": "user", "content": prompt}],
                     timeout=self.timeout_seconds,
+                    **self._options,
                 )
+                if self._on_usage is not None:
+                    self._on_usage(message.usage)
                 return parse_response(_extract_text(message), request)
             except GradeParseError as exc:
                 last_error = exc

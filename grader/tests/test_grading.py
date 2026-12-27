@@ -171,3 +171,13 @@ def test_fallback_client_does_not_call_a_model() -> None:
     # Passing a prompt that is obviously not JSON must not matter.
     grades = client.grade(request, "THIS IS NOT A PROMPT")
     assert len(grades) == len(request.rubric)
+
+
+def test_straight_quotes_match_curly_ones_in_the_text() -> None:
+    text = "Opening line. The city\u2019s plan is \u201cbold\u201d and it works."
+    verified, invalid = verify_cited_spans(
+        text, [CitedSpan(start=0, end=0, quote="The city's plan is \"bold\"")]
+    )
+    assert invalid == 0
+    assert verified[0].quote == "The city\u2019s plan is \u201cbold\u201d"
+    assert text[verified[0].start : verified[0].end] == verified[0].quote

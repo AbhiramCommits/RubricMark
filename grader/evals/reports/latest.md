@@ -1,18 +1,18 @@
 # RubricMark eval report
 
-Generated: 2026-11-20T03:21:39+00:00
+Generated: 2026-12-27T19:00:02+00:00
 
 Dataset: 44 submissions · 8 criteria · 2 assignments.
 
-The live Claude tier was **not measured** (no ANTHROPIC_API_KEY in the environment).
+The live tier comes from the answers saved in `live.json`. `--live` calls the model again.
 
 ## Overall
 
-| Tier | n | Exact | Adjacent ±1 | MAE | QWK | Note |
+| Tier | n | Exact | Adjacent ±1 | MAE | QWK | Source |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | fallback | 176 | 37.50% | 85.80% | 0.795 | 0.687 | Deterministic rubric-only scorer; no model call. |
 | mock | 176 | 87.50% | 100.00% | 0.125 | 0.962 | Synthetic replay fixtures; NOT live API output. |
-| llm | — | — | — | — | — | ANTHROPIC_API_KEY is not set; live Claude tier not measured. |
+| llm | 528 | 59.85% | 97.73% | 0.426 | 0.862 | Live deepseek-flash, 3 runs, measured 2026-12-27. |
 
 ## Per criterion
 
@@ -42,12 +42,26 @@ The live Claude tier was **not measured** (no ANTHROPIC_API_KEY in the environme
 | Counterargument | 22 | 100.00% | 100.00% | 0.000 | 1.000 |
 | Language & Conventions | 22 | 86.36% | 100.00% | 0.136 | 0.933 |
 
+### llm
+
+| Criterion | n | Exact | Adjacent ±1 | MAE | QWK |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Thesis & Position | 66 | 72.73% | 100.00% | 0.273 | 0.920 |
+| Evidence & Support | 66 | 77.27% | 100.00% | 0.227 | 0.939 |
+| Organization & Coherence | 66 | 59.09% | 100.00% | 0.409 | 0.880 |
+| Conventions & Clarity | 66 | 28.79% | 95.45% | 0.773 | 0.688 |
+| Claim & Audience | 66 | 69.70% | 95.45% | 0.348 | 0.862 |
+| Use of Evidence | 66 | 66.67% | 95.45% | 0.379 | 0.891 |
+| Counterargument | 66 | 69.70% | 100.00% | 0.303 | 0.921 |
+| Language & Conventions | 66 | 34.85% | 95.45% | 0.697 | 0.698 |
+
 ## Pipeline statistics
 
 | Tier | p50 ms | p95 ms | Parse-failure rate | Invalid-span rate | Fallback rate | Errors |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| fallback | 1 | 1 | 0.00% | 0.00% | 100.00% | 0 |
+| fallback | 0 | 1 | 0.00% | 0.00% | 100.00% | 0 |
 | mock | 0 | 0 | 0.00% | 0.00% | 0.00% | 0 |
+| llm | 2538 | 3128 | 0.00% | 0.27% | 0.00% | 0 |
 
 ## Threshold check
 

@@ -78,6 +78,22 @@ describe("highlightSpans", () => {
     expect(marked.map((segment) => segment.text).join("")).toBe("shorter week");
   });
 
+  it("finds the quote when an emoji shifts the grader's offsets", () => {
+    const text = "Buses help 🚌🚌 people. Buses help cities.";
+    const quote = "Buses help cities";
+    // The grader counts each emoji as one character.
+    const start = [...text.slice(0, text.indexOf(quote))].length;
+    const segments = highlightSpans(text, [
+      {
+        criterionId: "c1",
+        criterionName: "Claim",
+        tone: 0,
+        spans: [{ start, end: start + quote.length, quote }],
+      },
+    ]);
+    expect(segments.filter((s) => s.marks.length > 0).map((s) => s.text)).toEqual([quote]);
+  });
+
   it("returns no segments for empty text", () => {
     expect(highlightSpans("", [])).toEqual([]);
   });

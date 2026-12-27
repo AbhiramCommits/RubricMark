@@ -1,6 +1,6 @@
 {
   "tier": "fallback",
-  "note": "Floors for adjacent agreement and QWK; ceilings for MAE. Values were set below the measured baseline from the build's labeled set, leaving roughly 4-6 points of adjacent-agreement headroom and 0.05-0.15 MAE headroom.",
+  "note": "Floors for adjacent agreement and QWK; ceilings for MAE. Values were set below the measured baseline from the labeled set, leaving roughly 4-6 points of adjacent-agreement headroom and 0.05-0.15 MAE headroom.",
   "overall": {
     "min_adjacent": 0.82,
     "max_mae": 0.9,

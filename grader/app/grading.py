@@ -16,13 +16,15 @@ from app.prompts.v1 import get_prompt_builder
 from app.schemas import CitedSpan, CriterionGrade, GradeRequest, GradeResponse, RubricCriterion
 
 _WHITESPACE_RE = re.compile(r"\s+")
+# One character for one character, so offsets stay valid.
+_PLAIN_QUOTES = str.maketrans("\u2018\u2019\u201c\u201d", "''\"\"")
 
 
 def verify_cited_spans(text: str, spans: list[CitedSpan]) -> tuple[list[CitedSpan], int]:
     """Keep only quotes that literally appear in the submission.
 
-    Repairs wrong offsets and whitespace differences IFF the quote can be located
-    in the text. Anything else is dropped and counted as an invalid span.
+    Repairs wrong offsets, whitespace and curly/straight quote marks IFF the quote
+    can be located in the text. Anything else is dropped and counted as an invalid span.
     """
     verified: list[CitedSpan] = []
     invalid = 0
@@ -44,10 +46,13 @@ def verify_cited_spans(text: str, spans: list[CitedSpan]) -> tuple[list[CitedSpa
             else:
                 parts = [re.escape(part) for part in _WHITESPACE_RE.split(quote.strip()) if part]
                 if parts:
-                    match = re.search(r"\s+".join(parts), text)
+                    match = re.search(
+                        r"\s+".join(part.translate(_PLAIN_QUOTES) for part in parts),
+                        text.translate(_PLAIN_QUOTES),
+                    )
                     if match:
                         start = match.start()
-                        quote = match.group(0)
+                        quote = text[match.start() : match.end()]
 
         if start < 0:
             invalid += 1

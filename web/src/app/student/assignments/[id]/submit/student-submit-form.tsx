@@ -6,6 +6,20 @@ import { submitWorkAction, type SubmitState } from "./actions";
 
 const initialSubmitState: SubmitState = { error: null };
 
+/**
+ * Saves the work, then loads the feedback page. This runs here and not in an
+ * effect because saving also re-renders the page as "Already submitted", which
+ * removes the form, and an effect inside it might never run.
+ */
+async function submitAndOpenFeedback(
+  previous: SubmitState,
+  formData: FormData,
+): Promise<SubmitState> {
+  const result = await submitWorkAction(previous, formData);
+  if (result.next) window.location.assign(result.next);
+  return result;
+}
+
 export function StudentSubmitForm({
   assignmentId,
   minWords,
@@ -14,9 +28,11 @@ export function StudentSubmitForm({
   minWords: number;
 }) {
   const [state, formAction, pending] = useActionState<SubmitState, FormData>(
-    submitWorkAction,
+    submitAndOpenFeedback,
     initialSubmitState,
   );
+  const busy = pending || Boolean(state.next);
+
   const [body, setBody] = useState("");
   const words = countWords(body);
   const tooLong = body.length > 20000;
@@ -58,10 +74,10 @@ export function StudentSubmitForm({
 
       <button
         type="submit"
-        disabled={pending || body.trim().length === 0 || tooLong}
+        disabled={busy || body.trim().length === 0 || tooLong}
         className="rounded-md bg-accent px-4 py-2 text-sm font-semibold text-white disabled:opacity-60"
       >
-        {pending ? "Submitting…" : "Submit work"}
+        {busy ? "Submitting…" : "Submit work"}
       </button>
     </form>
   );

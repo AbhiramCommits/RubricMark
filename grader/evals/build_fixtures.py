@@ -1,7 +1,7 @@
-"""Build the mock replay fixtures from the human-labeled set.
+"""Build the mock replay fixtures from the labeled set.
 
 IMPORTANT: these are synthetic fixtures, not recorded Claude output. Each score
-starts from the human label and is shifted by a deterministic, documented hash
+starts from the label and is shifted by a deterministic, documented hash
 rule (roughly one in five criterion scores moves by one point). This gives the
 mock tier a realistic, non-perfect replay signal and exercises the full parse,
 span-verification, and persistence path. Never present these as live API output.
