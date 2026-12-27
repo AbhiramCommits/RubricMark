@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState, useState } from "react";
+import { useActionState, useEffect, useState } from "react";
 import { countWords } from "@/lib/format";
 import { submitWorkAction, type SubmitState } from "./actions";
 
@@ -17,6 +17,13 @@ export function StudentSubmitForm({
     submitWorkAction,
     initialSubmitState,
   );
+  // A full page load. The router sometimes dropped a redirect from the action,
+  // and the student stayed on "Submitting…" although the work was saved.
+  useEffect(() => {
+    if (state.next) window.location.assign(state.next);
+  }, [state.next]);
+  const busy = pending || Boolean(state.next);
+
   const [body, setBody] = useState("");
   const words = countWords(body);
   const tooLong = body.length > 20000;
@@ -58,10 +65,10 @@ export function StudentSubmitForm({
 
       <button
         type="submit"
-        disabled={pending || body.trim().length === 0 || tooLong}
+        disabled={busy || body.trim().length === 0 || tooLong}
         className="rounded-md bg-accent px-4 py-2 text-sm font-semibold text-white disabled:opacity-60"
       >
-        {pending ? "Submitting…" : "Submit work"}
+        {busy ? "Submitting…" : "Submit work"}
       </button>
     </form>
   );
