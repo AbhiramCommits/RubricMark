@@ -1,10 +1,24 @@
 "use client";
 
-import { useActionState, useEffect, useState } from "react";
+import { useActionState, useState } from "react";
 import { countWords } from "@/lib/format";
 import { submitWorkAction, type SubmitState } from "./actions";
 
 const initialSubmitState: SubmitState = { error: null };
+
+/**
+ * Saves the work, then loads the feedback page. This runs here and not in an
+ * effect because saving also re-renders the page as "Already submitted", which
+ * removes the form, and an effect inside it might never run.
+ */
+async function submitAndOpenFeedback(
+  previous: SubmitState,
+  formData: FormData,
+): Promise<SubmitState> {
+  const result = await submitWorkAction(previous, formData);
+  if (result.next) window.location.assign(result.next);
+  return result;
+}
 
 export function StudentSubmitForm({
   assignmentId,
@@ -14,14 +28,9 @@ export function StudentSubmitForm({
   minWords: number;
 }) {
   const [state, formAction, pending] = useActionState<SubmitState, FormData>(
-    submitWorkAction,
+    submitAndOpenFeedback,
     initialSubmitState,
   );
-  // A full page load. The router sometimes dropped a redirect from the action,
-  // and the student stayed on "Submitting…" although the work was saved.
-  useEffect(() => {
-    if (state.next) window.location.assign(state.next);
-  }, [state.next]);
   const busy = pending || Boolean(state.next);
 
   const [body, setBody] = useState("");
