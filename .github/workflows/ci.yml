@@ -115,7 +115,7 @@ jobs:
           cache: pip
           cache-dependency-path: grader/requirements.txt
       - run: npm ci
-      - run: pip install -r grader/requirements.txt
+      - run: python -m venv grader/.venv && grader/.venv/bin/pip install -r grader/requirements.txt
       - run: cd web && npx playwright install --with-deps chromium
       - run: npm run test:e2e
       - if: always()
