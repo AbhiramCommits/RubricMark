@@ -115,7 +115,7 @@ npm run demo
 
 The script migrates and seeds if needed, creates one submission for every
 seeded student using four rotating sample essays, runs the real batch worker,
-and prints teacher and student links. In this build it graded the full roster:
+and prints teacher and student links. On my run it graded the full roster:
 
 ```
 Demo roster: 30 students, 30 new submission(s) added for "The Case for a Four-Day School Week".
@@ -200,16 +200,15 @@ eval harness, and an `audit_events` row.
 
 ## Results
 
-All numbers below were produced in this build. Each block names the command that
+I produced all numbers below locally. Each block names the command that
 produced it.
 
 ### Eval: fallback and synthetic mock replay
 
 Command: `npm run eval -- --check` (writes `grader/evals/reports/latest.json` and
 `latest.md`). Dataset: `44 submissions · 8 criteria · 2 assignments` (from the
-same report). The live Claude tier was **not measured** because
-`ANTHROPIC_API_KEY` was not set in this environment; the report records it as
-skipped rather than guessing.
+same report). I did **not** measure the live Claude tier, because it
+needs an `ANTHROPIC_API_KEY`; the report records it as skipped.
 
 Overall (n = 176 criterion scores, 22 per criterion):
 
@@ -349,8 +348,8 @@ final error. Removing `GRADER_FAIL_RATE` restores normal service.
   grades. They exercise stratification (strong, mid, weak, off-topic, too short,
   empty, adversarial) but cannot estimate a production error rate. The method and
   limitations are documented in `grader/evals/data/README.md`.
-- **The live Claude tier was not measured.** No `ANTHROPIC_API_KEY` was present
-  in this environment, so the README reports no live-API numbers. With a key, run
+- **The live Claude tier was not measured.** I ran the harness
+  without an `ANTHROPIC_API_KEY`, so there are no live-API numbers here. With a key, run
   the harness with the `llm` tier; it records the row as live.
 - **The mock tier is not evidence of quality.** Its fixtures are generated from
   the human labels with a documented deterministic perturbation, so its 100%
